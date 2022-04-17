@@ -6,27 +6,27 @@ The idea of this project is to build and implement a crowd management system in 
 ***
 # Project Team:
 
-Abdallah Abdelnaby
-Mohamed Zaieda
-Rovan Adham
-Youssef Zoheiry
-Youssef Beshir
+* Abdallah Abdelnaby
+* Mohamed Zaieda
+* Rovan Adham
+* Youssef Zoheiry
+* Youssef Beshir
 
 # Hardware Requirements (In progress):
-1- STM32L432KC
-2- PIR Motion Sensor
-3- ESP32 (WiFi Module)
-4- Green and Red LEDs
-5- Contactless Infrared Thermometer Module - MLX90614.
-6- Jumper Wires
+* STM32L432KC
+* PIR Motion Sensor
+* ESP32 (WiFi Module)
+* Green and Red LEDs
+* Contactless Infrared Thermometer Module - MLX90614.
+* Jumper Wires
 
 # Software Requirements:
-1- STM32CubeIDE
-2- Telegram
-3- TeraTerm
+* STM32CubeIDE
+* Telegram
+* TeraTerm
 
 # Initial System Design:
-![image](https://user-images.githubusercontent.com/49607596/163704605-4346dc12-5f5f-432a-971d-3eeca67314da.png)
+![image](https://user-images.githubusercontent.com/49607596/163704625-507bb0db-3dcf-4bf1-a001-f5ce1426c8ef.png)
 
 
 
