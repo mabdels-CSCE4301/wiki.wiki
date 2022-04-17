@@ -28,5 +28,8 @@ The idea of this project is to build and implement a crowd management system in 
 # Initial System Design:
 ![image](https://user-images.githubusercontent.com/49607596/163704625-507bb0db-3dcf-4bf1-a001-f5ce1426c8ef.png)
 
+# System Use Case:
+![image](https://user-images.githubusercontent.com/49607596/163705012-fcd612a6-4408-4c4e-994f-d43c3e1acfa5.png)
 
+The use case shows how will users interact with the system. User1 enters the premise after passing by the infrared contactless temperature sensing point, 2 LEDs indicate if the person's body temperature is within the safe range or not. Since the premise's max. capacity is 5 persons a notification will be sent to users on telegram alarming the users. User2 can ask the Telegram bot of the current number of people in the premise before entring, in addition to the average body temperature.
 
