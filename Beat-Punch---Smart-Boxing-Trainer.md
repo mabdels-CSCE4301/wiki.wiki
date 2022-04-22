@@ -50,7 +50,7 @@ The challenge is analyzing the Fourier transform of the song in real-time while 
 
 * The schematic uses an arduino as it was the only schematic available on circuit.io, but we will use the nucleo board.
 
-[Circuit Diagram](https://www.circuito.io/app?components=512,11021,13678,336411,855863,855863,855863,855863,855863,855863,942700,942700,942700,942700,942700,942700)
+[Circuit Diagram Link](https://www.circuito.io/app?components=512,11021,13678,336411,855863,855863,855863,855863,855863,855863,942700,942700,942700,942700,942700,942700)
 
 # First Prototype
 **In Progress**
@@ -65,4 +65,5 @@ The challenge is analyzing the Fourier transform of the song in real-time while 
 **In Progress**
 
 # References
-**In Progress**
+
+[LiteBoxer Homepage](https://liteboxer.com/pages/homepage-2)
