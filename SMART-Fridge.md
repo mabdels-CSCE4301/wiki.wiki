@@ -1,9 +1,9 @@
+# System Description
+
 # Team Members
 * Mohamed Ashraf Taha
 * Mohamed El-shenawy
 * Omar ElMahdy
-
-# System Description
 
 # Hardware Requirements
 * 1 ESP32
