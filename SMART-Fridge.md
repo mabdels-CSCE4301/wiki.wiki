@@ -9,7 +9,7 @@
 * 1 ESP32
 * 1 STM32L432KC
 * 1 DHT11 (Temperature Sensor)
-* 1  LM35DZ (Temperature Sensor)
+* 1 LM35DZ (Temperature Sensor)
 * 2 LEDs
 * 1 MS5540C (Pressure Sensor)
 * 1 HMC5883L (GPS module)
@@ -30,7 +30,7 @@
 ![InitialDesign drawio](https://user-images.githubusercontent.com/75078872/164722465-17456f92-b080-46df-929f-81c485e0ff13.svg)
 
 # Physical Connections
-** In Progress**
+**In Progress**
 
 # First Prototype
 **In Progress**
