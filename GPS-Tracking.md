@@ -4,6 +4,12 @@ The idea is to build an embedded localization system that can be attached to any
 
 # System Description
 
-# Hardware Components
+# Hardware Requirements
+1. SIM808 GPS-GSM-GPRS Module
+2. GSM Antenna
+3. GPS Antenna
+4. 3.7V Battery 
+5. NUCLEO-L432KC board
 
-# Software Components
+
+# Software Requirements
