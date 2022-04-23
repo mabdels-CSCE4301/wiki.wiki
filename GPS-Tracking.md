@@ -15,10 +15,16 @@ The idea is to build an embedded localization system that can be attached to any
 * 1 SIM Card
 * 1 STM32 NUCLEO-L432KC board
 
-The image below illustrates the SIM808 module connected to a 3.7 battery, GSM Antenna, and GPS Antenna.
+The following image illustrates the SIM808 module connected to a 3.7 battery, GSM Antenna, and GPS Antenna.
 ![](https://cdn-shop.adafruit.com/970x728/2542-02.jpg)
 
 # Software Requirements
 * STM32 CubeIDE
 * TeraTerm
 * ThingSpeak for IoT Projects
+* Google Maps
+
+#Initial Design Diagram
+
+The following diagram represents the initial connections required to implement the GPS Tracking system.
+![](https://lh3.googleusercontent.com/keep-bbsk/AGk0z-MnOa5zZz1I8-a47FCJalsFsgOgt6hh4VFuIVnwytDoXU84fsLmKKeQZw0TKt75RJv32VRF9tdSx6NL6RSoGN854zcaUEaVZFaxjfPTh21LOH9h=s1600)
