@@ -26,5 +26,5 @@ The following image illustrates the SIM808 module connected to a 3.7 battery, GS
 
 # Initial Design Diagram
 
-The following diagram represents the initial connections required to implement the GPS Tracking system.
-![](https://lh3.googleusercontent.com/keep-bbsk/AGk0z-MnOa5zZz1I8-a47FCJalsFsgOgt6hh4VFuIVnwytDoXU84fsLmKKeQZw0TKt75RJv32VRF9tdSx6NL6RSoGN854zcaUEaVZFaxjfPTh21LOH9h=s1600)
+The following diagram represents the connections required to implement the GPS Tracking system.
+![](https://lh4.googleusercontent.com/c-jRLs368bGuSi2GdGbh7fDuczmQXoI45MHCHS9VnVSgkNVairXok3kgWsqTM7XJyWpGG7CjsacD_qr0KvgCCFSydMA_vLc3PwJFUQkF4FEBHrjgeSnnloReq5z1Gpx79n59mWCy)
