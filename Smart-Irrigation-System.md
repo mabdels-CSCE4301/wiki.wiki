@@ -28,6 +28,6 @@ Our goal is to build an embedded system that is responsible for performing a sma
 
 # Initial Design Diagram
 ![Car Motor](https://i.postimg.cc/8sQZwFrM/Whats-App-Image-2022-04-23-at-11-18-34-PM.jpg)
-
+![car dagu motor](https://i.postimg.cc/Hs9N32BL/Whats-App-Image-2022-04-23-at-11-20-21-PM.jpg)
 The following diagram represents the connections required to implement the GPS Tracking system.
 ![](https://lh4.googleusercontent.com/c-jRLs368bGuSi2GdGbh7fDuczmQXoI45MHCHS9VnVSgkNVairXok3kgWsqTM7XJyWpGG7CjsacD_qr0KvgCCFSydMA_vLc3PwJFUQkF4FEBHrjgeSnnloReq5z1Gpx79n59mWCy)
