@@ -14,6 +14,8 @@ The idea is to build an embedded localization system that can be attached to any
 * 1 3.7V Battery 
 * 1 SIM Card
 * 1 STM32 NUCLEO-L432KC board
+
+The image below illustrates the SIM808 module connected to a 3.7 battery, GSM Antenna, and GPS Antenna.
 ![](https://cdn-shop.adafruit.com/970x728/2542-02.jpg)
 
 # Software Requirements
