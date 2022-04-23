@@ -8,12 +8,14 @@ The idea is to build an embedded localization system that can be attached to any
 # System Description
 
 # Hardware Requirements
-1. SIM808 GPS-GSM-GPRS Module
-2. GSM Antenna
-3. GPS Antenna
-4. 3.7V Battery 
-5. NUCLEO-L432KC board
+* 1 SIM808 GPS-GSM-GPRS Module
+* 1 GSM Antenna
+* 1 GPS Antenna
+* 1 3.7V Battery 
+* 1 SIM Card
+* 1 STM32 NUCLEO-L432KC board
 
 
 # Software Requirements
-1. STM32 CubeIDE
+* STM32 CubeIDE
+* TeraTerm
