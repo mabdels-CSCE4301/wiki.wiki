@@ -6,7 +6,7 @@
 * Mahmoud A Elshinawy
 
 # Project Idea
-Our goal is to build an embedded system that is responsible for performing a smart irrigation system. It monitors the soil humidity using the humidity sensor. It will use the sensor to measure the soil moisture and based on it, we will be using the Bluetooth module to control a robot to irrigate the desired piece of land. 
+Our goal is to build an embedded system that is responsible for performing a smart irrigation system. It monitors the soil moisture using the soil moisture sensor. It will use the sensor to measure the soil moisture and based on it, we will be using the Bluetooth module to control a robot to irrigate the desired piece of land. 
 
 # Hardware Requirements
 * STM32L432KC
@@ -31,4 +31,4 @@ Firstly, The Analog Digital Converter of the Nucleo board will be configured, an
 
 # Initial Design Diagram
 ![Car Motor](https://i.postimg.cc/kg8CvZBt/Whats-App-Image-2022-04-23-at-11-18-34-PM.jpg)
-s
+![design](https://i.postimg.cc/VL9QStTj/pic-design-conn.png)
