@@ -24,7 +24,7 @@ The following image illustrates the SIM808 module connected to a 3.7 battery, GS
 * ThingSpeak for IoT Projects
 * Google Maps
 
-#Initial Design Diagram
+# Initial Design Diagram
 
 The following diagram represents the initial connections required to implement the GPS Tracking system.
 ![](https://lh3.googleusercontent.com/keep-bbsk/AGk0z-MnOa5zZz1I8-a47FCJalsFsgOgt6hh4VFuIVnwytDoXU84fsLmKKeQZw0TKt75RJv32VRF9tdSx6NL6RSoGN854zcaUEaVZFaxjfPTh21LOH9h=s1600)
