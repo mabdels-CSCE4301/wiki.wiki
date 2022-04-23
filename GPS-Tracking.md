@@ -13,3 +13,4 @@ The idea is to build an embedded localization system that can be attached to any
 
 
 # Software Requirements
+1. STM32 CubeIDE
