@@ -32,3 +32,4 @@ Firstly, The Analog Digital Converter of the Nucleo board will be configured, an
 # Initial Design Diagram
 ![Car Motor](https://i.postimg.cc/kg8CvZBt/Whats-App-Image-2022-04-23-at-11-18-34-PM.jpg)
 ![design](https://i.postimg.cc/VL9QStTj/pic-design-conn.png)
+The above pictures represent the components of our system. The first picture is the car or the robot responsible for irrigating the land. The second picture represents the Nucleo Board along with the soil moisture sensor. 
