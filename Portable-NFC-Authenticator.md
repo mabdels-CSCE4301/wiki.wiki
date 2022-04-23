@@ -28,7 +28,7 @@ The end goal of our project is to create an integrated portable NFC authenticati
 
 # System Design: 
 
-<img src="https://i.ibb.co/9hGtdKL/Block-Diagram.png" width="1000">
+<img src="https://i.ibb.co/zPnb5Jd/Block-Diagram.png" width="1000">
 
 
 
