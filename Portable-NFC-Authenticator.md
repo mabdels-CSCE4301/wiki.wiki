@@ -16,7 +16,7 @@ The end goal of our project is to create an integrated portable NFC authenticati
 * 1 Nucleo STM32 Board
 * 2 LEDs
 
-* ESP32 Wi-Fi Module
+* 1 ESP32 Wi-Fi Module
 <img src="https://i.ibb.co/ZfYLywb/Screen-Shot-2022-04-23-at-9-27-05-PM.png" width="500">
 
 
