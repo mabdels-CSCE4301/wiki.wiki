@@ -25,7 +25,7 @@ In this project, we will be building a home automation system based on the STM32
 * Google Assistant
 * ESP Web Server 
 # System Architecture 
-![Project Architecture](https://i.imgur.com/1CSI4jG.png)
+![Project Architecture](https://i.imgur.com/uhL5cbZ.png)
 
 
  
