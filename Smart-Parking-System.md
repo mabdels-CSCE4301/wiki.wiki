@@ -43,20 +43,3 @@ only if there is an available slot.
 ![InitialDesign ](https://user-images.githubusercontent.com/51237986/164992127-dde04436-d6ec-4d35-a176-88008608a6ad.png)
 
 
-
-# Physical Connections
-**In Progress**
-
-# First Prototype
-**In Progress**
-
-# Second Prototype
-**In Progress**
-# Final Prototype
- **In Progress**
-
-# Limitations
-**In Progress**
-
-# References
-**In Progress**
