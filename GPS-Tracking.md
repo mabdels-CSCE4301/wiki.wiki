@@ -16,7 +16,7 @@ The idea is to build an embedded localization system that can be attached to any
 The following images illustrates the SIM808 module connected to a 3.7 battery, GSM Antenna, and GPS Antenna.
 ![](https://cdn-shop.adafruit.com/970x728/2542-02.jpg)
 
-The following image illustrates the SIM808 Module from front and back.
+The following two images illustrate the SIM808 Module from front and back.
 ![](https://cdn-shop.adafruit.com/970x728/2542-05.jpg)  ![](https://cdn-shop.adafruit.com/970x728/2542-04.jpg)
 
 
@@ -29,7 +29,6 @@ The following image illustrates the SIM808 Module from front and back.
 # Initial Design Diagram
 
 The following diagram represents the connections required to implement the GPS Tracking system.
-![](https://lh4.googleusercontent.com/c-jRLs368bGuSi2GdGbh7fDuczmQXoI45MHCHS9VnVSgkNVairXok3kgWsqTM7XJyWpGG7CjsacD_qr0KvgCCFSydMA_vLc3PwJFUQkF4FEBHrjgeSnnloReq5z1Gpx79n59mWCy)
 ![](https://lh4.googleusercontent.com/zuxHZUZKVNXzJvIulwHBbebxVHp2RFfiX3KsY08U71BWML6y4ALvj10JRcqP-R0eNj1XkZ7L2AxBzwVjGLORMezJZ0J_Ps55tQ0UVGXsrpT73yiztvFYBTDax76SnLtkQBjBdyXF)
 
 In this Diagram, the SIM808 module is connected to UART1 of the STM32 nucleo board via its TX and RX pins (D1 and D0, respectively). 
