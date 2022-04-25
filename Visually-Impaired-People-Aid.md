@@ -1,0 +1,32 @@
+# Visually Impaired People Aid
+
+# Project Idea:
+We are creating an embedded system to help visually impaired people navigate without needing a white cane by sensing approaching obstacles. The belt we will use will have multiple sensors that detects obstacles in 4 different directions and their distances. Once an obstacles is under the threshold distance the buzzers will start emitting a sound, the frequency of that sound will increase as the distance of the object decreases.
+
+# Hardware components:
+•	STM32 board (L432KC), 1 or more
+
+•	Breadboard, 1 or more
+
+•	Cables
+
+•	HC-SR04 sensor, 4 or more
+
+•	Portable power source, 1
+
+•	Belt
+
+•	Sensor container
+
+•	Passive buzzer, 4
+
+
+# Software components:
+•	STM Cube IDE
+
+•	STM Cube MX
+
+•	µVision IDE - Keil
+
+# Design Diagram:
+![EmbeddedProjectDesign](https://user-images.githubusercontent.com/75047331/164745561-d174359f-c464-4637-9b67-45696d2aa02b.PNG)
