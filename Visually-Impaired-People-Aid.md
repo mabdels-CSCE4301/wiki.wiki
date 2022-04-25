@@ -1,5 +1,16 @@
 # Visually Impaired People Aid
 
+# Team Members:
+Omar El Harras
+ 
+Donia Abdelaziz
+
+Ahmed Ahmed
+
+Ali El Sayed
+
+Ali Zidan
+
 # Project Idea:
 We are creating an embedded system to help visually impaired people navigate without needing a white cane by sensing approaching obstacles. The belt we will use will have multiple sensors that detects obstacles in 4 different directions and their distances. Once an obstacles is under the threshold distance the buzzers will start emitting a sound, the frequency of that sound will increase as the distance of the object decreases.
 
@@ -30,3 +41,12 @@ We are creating an embedded system to help visually impaired people navigate wit
 
 # Design Diagram:
 ![EmbeddedProjectDesign](https://user-images.githubusercontent.com/75047331/164745561-d174359f-c464-4637-9b67-45696d2aa02b.PNG)
+
+# First prototype:
+In progress.
+
+# Second prototype:
+In progress.
+
+# Final prototype:
+In progress.
