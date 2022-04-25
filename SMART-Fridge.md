@@ -26,6 +26,8 @@ The goal of our project is to implement a SMART Fridge. With our Embedded system
 * Keil uVision
 * TeraTerm
 * Arduino IDE
+* FreeRTOS
+* CMSIS_V2
 
 # System Design
 
