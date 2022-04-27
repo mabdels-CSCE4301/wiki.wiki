@@ -1,7 +1,9 @@
 # Team Members:
-### Menna Tageldien
-### Yassin Walid
-### John Gamal
+**Menna Tageldien**
+
+**Yassin Walid**
+
+**John Gamal**
 
 
 # Project description:
