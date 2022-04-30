@@ -1,9 +1,13 @@
+# Project Description
+The objective of this project is to provide an identification system to be used in healthcare settings. The system will be able to identify any RFID-tagged elements within the environment and provide all the necessary information regarding these elements. We are planning to not only identify medical equipment, but also the patients, the rooms and potentially the doctors. Essentially, the system does not have to be specific to one type of ‘elements’ but rather it can be generalised to identify any present tagged-element within its environment. However, the information provided will vary significantly depending on the type of that element as the information provided for a piece of equipment will be quite different from that of a newly born baby.
+
+# Github Repository
+https://github.com/ramezmoussa/Healthcare-Identification-System
+
 # Team Members
 1. Hany Moussa - 900171833
 2. Ramez Moussa - 900171864
 
-# Project Description
-The objective of this project is to provide an identification system to be used in healthcare settings. The system will be able to identify any RFID-tagged elements within the environment and provide all the necessary information regarding these elements. We are planning to not only identify medical equipment, but also the patients, the rooms and potentially the doctors. Essentially, the system does not have to be specific to one type of ‘elements’ but rather it can be generalised to identify any present tagged-element within its environment. However, the information provided will vary significantly depending on the type of that element as the information provided for a piece of equipment will be quite different from that of a newly born baby.
 
 # Components
 We will be utilising a wide variety of components to provide our generalised healthcare identification system. A list of the hardware components can be found below:
@@ -31,6 +35,12 @@ For the stage, we made a slight modification which is using ESP32 instead of ESP
 The updated Project Design can be seen below:
 
 ![ES-Project-Block-Diagram drawio](https://user-images.githubusercontent.com/57135988/166105890-42e031b8-7e6a-409e-9940-051029782674.png)
+
+# Updated Components:
+5. ~ESP-01 ESP8266~ ESP-32 Serial Wifi Module
+
+# Updated Software:
+1. ~Thinkspeak~ Firebase
 
 
 By this stage, we managed to setup ESP32 to connect to Wifi as well as reach Firebase. We created a datastore on Firebase that we will be accessing and examples of accessing present data is shown in the screenshot below.
