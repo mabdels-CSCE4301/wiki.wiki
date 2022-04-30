@@ -15,11 +15,11 @@ We will be utilising a wide variety of components to provide our generalised hea
 2. RC522 RFID Reader/Writer Module
 3. RFID tags 
 4. HC-06 bluetooth module
-5. ESP-01 ESP8266 Serial Wifi Module
+5. ~ESP-01 ESP8266~ ESP-32 Serial Wifi Module (updated while working on the first prototype)
 6. Cellphone on which the information will be displayed via bluetooth
 
 In terms of software, we will be utilising:
-1. Thinkspeak (an IoT platform on which we will be storing our database)
+1. ~Thinkspeak~ (Firebase) (updated while working on the first prototype)
 2. STM32CubeIDE (the IDE for the development)
 3. A bluetooth serial terminal on the cellphone to be used
 
