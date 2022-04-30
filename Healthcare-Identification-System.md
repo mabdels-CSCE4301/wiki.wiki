@@ -28,6 +28,13 @@ Essentially, the RFID reader will be connected to the microcontroller using SPI.
 # First Prototype
 For the stage, we made a slight modification which is using ESP32 instead of ESP-8266. We were not able to find ESP-8266 available so we decided to use ESP32 instead because it provides pretty much the same functionality (connecting to Wifi and send/receive from the cloud). We also decided to change our cloud platform to be Firebase instead of Thinkspeak. We realised that Thinkspeak is supported the most with monitoring and/or recording data into the cloud but it is not very well suited for a database-like system. Instead, we will be using Firebase as it has an available dataset feature that would allow us to read and/or write to the database using our microcontroller.
 
-By this stage, we managed to setup ESP32 to connect to Wifi as well as reach Firebase. We created a datastore on Firebase that we will be accessing and an example of accessing a present document is shown below.
+The updated Project Design can be seen below:
 
-For the next prototype, we hope we will successfully send the data read from Firebase to the Nucleoboard using UART and from the Nucleoboard, we will send that data to a mobile phone using a UART-connected Bluetooth module 
+![ES-Project-Block-Diagram drawio](https://user-images.githubusercontent.com/57135988/166105890-42e031b8-7e6a-409e-9940-051029782674.png)
+
+
+By this stage, we managed to setup ESP32 to connect to Wifi as well as reach Firebase. We created a datastore on Firebase that we will be accessing and examples of accessing present data is shown in the screenshot below.
+
+![WhatsApp Image 2022-04-30 at 1 39 19 PM](https://user-images.githubusercontent.com/57135988/166105949-650e6744-3768-498c-b0ba-312a05b6b229.jpeg)
+
+For the next prototype, we hope we will successfully send the data read from Firebase to the Nucleoboard using UART and from the Nucleoboard, we will do any needed processing and/or configuration and then send that data to a mobile phone using a UART-connected Bluetooth module 
