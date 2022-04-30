@@ -61,6 +61,11 @@ In this milestone, we worked on the LCD 1602 and tried to use it with our stm32l
 
 <img width="650" alt="Screen Shot 2022-05-01 at 1 41 54 AM" src="https://user-images.githubusercontent.com/78804380/166126183-6c493371-67c0-40bd-b700-3a65d0643174.png">
 
+## Main function:
+
+<img width="638" alt="Screen Shot 2022-05-01 at 1 57 58 AM" src="https://user-images.githubusercontent.com/78804380/166126501-4bcaa706-ebd1-4282-9931-b5d837a1e452.png">
+
+
 ## References:
 https://nizarmohideen.herokuapp.com/video59
 
