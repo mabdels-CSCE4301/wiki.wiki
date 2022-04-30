@@ -53,7 +53,24 @@ The challenge is analyzing the Fourier transform of the song in real-time while 
 [Circuit Diagram Link](https://www.circuito.io/app?components=512,11021,13678,336411,855863,855863,855863,855863,855863,855863,942700,942700,942700,942700,942700,942700)
 
 # First Prototype
-**In Progress**
+
+For the first prototype, we decided to implement the logic to light the LEDs at random for a predefined duration, which signals which button to press. Every LED is assigned a single button. When the user presses the correct button, a new LED will light at random and some statisitcal metrics are collected. If the user fails to press the correct button during the predefined period, then it will be counted as a missed punch, given maximum response rate. The metrics collected are response rate per punch, average response rate per round, and time took per round. They are communcaited to the user via USART.
+
+## Prototype 1 Connections:
+<img src="https://user-images.githubusercontent.com/50206867/166117711-19527b62-fdca-45c4-9d55-4369672cfb22.jpg" alt="Prototype 1 Connections" width="800"/>
+
+### Hardware used in this prototype:
+- STM32 l432kc nucleo board
+- 6 push buttons
+- 6 LEDs
+- 6 1kΩ resistors
+- Wires
+
+## Demo:
+
+![IMG_8059](https://user-images.githubusercontent.com/50206867/166117867-be31fe4a-1002-4f1a-b260-d45295a4be0e.GIF)
+
+
 
 # Second Prototype
 **In Progress**
