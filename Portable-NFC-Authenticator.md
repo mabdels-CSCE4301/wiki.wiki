@@ -5,7 +5,11 @@ Ahmed Ashraf
 
 Ahmed Wael 
 
-Nourhan Nada 
+Nourhan Nada
+
+
+# GitHub Repository
+https://github.com/AdhamHegazy/portable-nfc-authenticator
 
 
 # Overview: 
@@ -29,6 +33,21 @@ The end goal of our project is to create an integrated portable NFC authenticati
 # System Design: 
 
 <img src="https://i.ibb.co/s585ndy/Block-diagram-1.png" width="1000">
+
+# First Prototype
+For this prototype, our main objective was to get the NFC reader working, as well as set the infrastructure for authentication. We used SPI3 connection with the NFC module in order to make sure that we are able to read the uid's of the NFC cards and tags that we have. We faced some problems with the initial configuration of the SPI3 channel communicating with the NFC module, but we solved them by fixing the Clock rate, Scaler, and bit-direction (LSB or MSB).
+
+Currently, we check that there is an NFC module connected on SPIT3 (i.e. a successful connection), then we read the uid, and transmit it through UART to display it through TeraTerm. For the next prototypes, we would pass the uid to an authenticate function, which would use connections to a backend server.
+
+Code can be found on <a name="GitHub Repository"> our github repository </a>
+
+## Connections
+<img src="https://i.ibb.co/rv1rmGn/PXL-20220430-211711358.jpg" width="1000">
+
+## Demo Video
+https://youtu.be/rhVR1m4Tzeg
+
+
 
 
 
