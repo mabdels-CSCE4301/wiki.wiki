@@ -8,7 +8,7 @@ Ahmed Wael
 Nourhan Nada
 
 
-# GitHub Repository
+# GitHub Repository <span id="Github"><span>
 https://github.com/AdhamHegazy/portable-nfc-authenticator
 
 
@@ -39,7 +39,7 @@ For this prototype, our main objective was to get the NFC reader working, as wel
 
 Currently, we check that there is an NFC module connected on SPIT3 (i.e. a successful connection), then we read the uid, and transmit it through UART to display it through TeraTerm. For the next prototypes, we would pass the uid to an authenticate function, which would use connections to a backend server.
 
-Code can be found on <a name="GitHub Repository"> our github repository </a>
+Code can be found on [our github repository](#Github)
 
 ## Connections
 <img src="https://i.ibb.co/rv1rmGn/PXL-20220430-211711358.jpg" width="1000">
