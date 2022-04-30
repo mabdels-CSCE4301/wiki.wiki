@@ -25,3 +25,9 @@ Essentially, the RFID reader will be connected to the microcontroller using SPI.
 ![ES-Project-Block-Diagram drawio (4)](https://user-images.githubusercontent.com/57135988/164934623-6baf4c5f-a7db-45e4-a910-724c485d3158.png)
 
 
+# First Prototype
+For the stage, we made a slight modification which is using ESP32 instead of ESP-8266. We were not able to find ESP-8266 available so we decided to use ESP32 instead because it provides pretty much the same functionality (connecting to Wifi and send/receive from the cloud). We also decided to change our cloud platform to be Firebase instead of Thinkspeak. We realised that Thinkspeak is supported the most with monitoring and/or recording data into the cloud but it is not very well suited for a database-like system. Instead, we will be using Firebase as it has an available dataset feature that would allow us to read and/or write to the database using our microcontroller.
+
+By this stage, we managed to setup ESP32 to connect to Wifi as well as reach Firebase. We created a datastore on Firebase that we will be accessing and an example of accessing a present document is shown below.
+
+For the next prototype, we hope we will successfully send the data read from Firebase to the Nucleoboard using UART and from the Nucleoboard, we will send that data to a mobile phone using a UART-connected Bluetooth module 
