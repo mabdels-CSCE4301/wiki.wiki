@@ -43,7 +43,12 @@ We are creating an embedded system to help visually impaired people navigate wit
 ![EmbeddedProjectDesign](https://user-images.githubusercontent.com/75047331/164745561-d174359f-c464-4637-9b67-45696d2aa02b.PNG)
 
 # First prototype:
+
+Progress Update:
 We have written a code that can handle 3 Ultrasonic sensors, find the minimum distance between the 3 sensors and buzz the buzzer accordingly. We successfully tested the code.
+
+Next Step:
+Attaching sensors onto the belt and testing the code and calibrating it based on the test results.
 
 # Second prototype:
 In progress.
