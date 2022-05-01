@@ -41,8 +41,7 @@ When it comes to the PIR motion sensor setup, we used two PIR motion sensors tha
 
 Video Link for the PIR motion sensors demo: https://youtube.com/shorts/tmzkYbuTjeI
 
-
-	Regarding the ESP32 Wifi module that will be used for HTTP communication with Telegram APIs. We have tested scanning the available Wifi Connections nearby the module. We have also tested the communication between the module and Telegram Bot, as shown below in the screenshot, however there is a delay between sending and receiving the message, in addition to dropping some commands, we are investigating this issue and will be working on it till the next milestone.
+Regarding the ESP32 Wifi module that will be used for HTTP communication with Telegram APIs. We have tested scanning the available Wifi Connections nearby the module. We have also tested the communication between the module and Telegram Bot, as shown below in the screenshot, however there is a delay between sending and receiving the message, in addition to dropping some commands, we are investigating this issue and will be working on it till the next milestone.
 
 ![](https://drive.google.com/file/d/1IFOsK5-PPqNXe555KaqfRcOtD2xwcgqi/view?usp=sharing)
 ![](https://drive.google.com/file/d/1pS3ZtPJM87hYWCfw1dAjgW8B8urTl0G1/view?usp=sharing)
