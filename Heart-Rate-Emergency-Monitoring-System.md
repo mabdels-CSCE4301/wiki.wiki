@@ -37,4 +37,7 @@ The project is currently implemented for gym use but can be extended to home use
 
 In this milestone, we wrote the code for the project and tested some of its functionalities to make sure it is working as expected. Since we still did not have access to the wifi module, we could not test the cloud functionality yet, so we are aiming at testing it in the next milestone. As for the heart rate sensor, we tested its part of the code using a potentiometer, since it produces an analog signal similar to the heart rate sensor. Using this potentiometer, we were able to test the analog to digital conversion and the alarm functionality, where a buzzer goes off when the sensor reading goes above a certain threshold, signifying that the heart rate of the person is dangerous and that they need medical assistance.
 
+Link for first prototype demo: https://drive.google.com/drive/folders/116t7-BvygIgo_qdaVKX7EyjBcumqv7Lo?usp=sharing
+
+
 ***
