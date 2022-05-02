@@ -43,3 +43,6 @@ only if there is an available slot.
 ![InitialDesign ](https://user-images.githubusercontent.com/51237986/164992127-dde04436-d6ec-4d35-a176-88008608a6ad.png)
 
 
+# Prototype 1 Update
+We were able to hook up all IR sensors needed with a corresponding led output to each that's used as a parking space
+
