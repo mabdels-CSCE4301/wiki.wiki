@@ -51,7 +51,15 @@ Next Step:
 Attaching sensors onto the belt and testing the code and calibrating it based on the test results.
 
 # Second prototype:
-In progress.
+
+Progress Update:
+We attached the sensors, buzzers and the STM board to the belt and we successfully tested it.
+
+Next Step:
+The buzzer sound is too quiet so we will try to make it louder.
+
+Demo Video Link:
+https://drive.google.com/file/d/1E1_nKRRXoEJW6rlucN_z-orAYR1b-wM6/view?usp=sharing
 
 # Final prototype:
 In progress.
