@@ -38,7 +38,7 @@ https://github.com/mohamedashraftaha/SMART-Fridge.git
 
 # System Design
 
-![InitialDesign drawio](https://user-images.githubusercontent.com/75078872/164722465-17456f92-b080-46df-929f-81c485e0ff13.svg)
+![image](https://user-images.githubusercontent.com/75078872/166977931-3fdaec72-9a9d-4ae8-9d69-183ac9be83a4.png)
 
 # Physical Connections
 **In Progress**
@@ -47,12 +47,14 @@ https://github.com/mohamedashraftaha/SMART-Fridge.git
 
 Progress:
 
-In this milestone, we were able to interface with our temperature sensor (as shown in the prototype demo). We also were able to configure the ESP32 wifi module to connect to cayenne, which is an IoT analytics platform service, and also successfully integrated our ESP32 with the telegram bot. We also implemented the logic of the PWM timer that will mimic the functionality of an AC.
+In this milestone, we were able to interface with our temperature sensor (as shown in the prototype demo). We also were able to configure the ESP32 wifi module to connect to cayenne, which is an IoT analytics platform service.
 
 Next Steps:
 - We are currently trying a more suitable pressure sensor for our project
 - we will send the temperature values produced by the temperature sensor to ESP32 to be sent to cayenne to analyze the results
 - we will start working on the GPS as a final step in our project.
+- We are currently working on connecting to telegram bot and WhatsApp Bot
+- we are working on the logic of the pwm that will mimic the AC
 
 Prototype Demo: https://drive.google.com/file/d/1nfIpaBxZxsNidFfPM9dbTh3mpdhAGIvq/view?usp=sharing
 
