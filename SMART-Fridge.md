@@ -7,17 +7,19 @@ The goal of our project is to implement a SMART Fridge. With our Embedded system
 * Mohamed El-shenawy
 * Omar ElMahdy
 
+# Source Code & implementaion:
+https://github.com/mohamedashraftaha/SMART-Fridge.git
+
 # Hardware Requirements
 * 1 ESP32
 * 1 STM32L432KC
-* 1 DHT11 (Temperature Sensor)
 * 1 LM35DZ (Temperature Sensor)
-* 2 LEDs
+* 1 LEDs
 * 1 MS5540C (Pressure Sensor)
 * 1 HMC5883L (GPS module)
 * 1 RKI3141        IR Infrared Obstacle Avoidance Sensor
 * 3 10KΩ Resistors
-* 3 300Ω Resistors
+* 3 800Ω Resistors
 * Breadboard
 * Jumper wires
 
@@ -59,4 +61,7 @@ Prototype Demo: https://drive.google.com/file/d/1nfIpaBxZxsNidFfPM9dbTh3mpdhAGIv
 **In Progress**
 
 # References
-**In Progress**
+1. [ESP32 Telegram](https://randomnerdtutorials.com/telegram-control-esp32-esp8266-nodemcu-outputs/)
+2. [ESP32 WhatsApp ](https://www.youtube.com/watch?v=in3W1d_BpXw)
+3. [ThingESP Platform](https://github.com/SiddheshNan/ThingESP-Arduino-Library)
+4. [LM35DZ Datasheet](https://www.ti.com/lit/ds/symlink/lm35.pdf)
