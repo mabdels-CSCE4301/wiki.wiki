@@ -48,6 +48,32 @@ Code can be found on [our github repository](https://github.com/AdhamHegazy/port
 https://youtu.be/rhVR1m4Tzeg
 
 
+# Milestone 2
+
+## Overview
+
+For this milestone, we worked on connecting the ESP32 module with WiFi and sending GET requests to a web portal of our own creation (created using Flask for backend, HTML and Jinja for frontend, and MySQL for database).
+
+We used the Arduino IDE to configure the ESP32 module and connect it to WiFi and send the GET request. Then, we made it communciate with the STM32 board using UART.
+
+You can find the code for this milestone on our github repo on the MS2 branch.
+
+Link: https://github.com/AdhamHegazy/portable-nfc-authenticator/tree/ms2
+
+Link to Portal: https://portableauth.pythonanywhere.com/
+
+## What's Next
+
+Our main issue right now is that the physical connections of the wires are very shaky, and we spend a lot of time simply adjusting the cables. We need to find a way to stabilize the NFC reader on the breadboard so that we overcome this issue. We also need to integrate the LCD screen, but this should be simple enough.
+
+## Demo
+<img src="https://i.ibb.co/CQVXbQK/IMG-2026.jpg" width="1000">
+
+## Portal
+<img src="https://i.ibb.co/sPh7J9r/Capture.png" width="1000">
+
+## Connections
+<img src="https://i.ibb.co/wz1ccxH/IMG-2030.jpg" width="1000">
 
 
 
