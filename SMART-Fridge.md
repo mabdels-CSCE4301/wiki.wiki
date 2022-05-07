@@ -12,8 +12,10 @@ The goal of our project is to implement a SMART Fridge. With our Embedded system
 * Mohamed El-shenawy
 * Omar ElMahdy
 
+
+
 # Source Code & implementaion:
-https://github.com/mohamedashraftaha/SMART-Fridge.git
+[GitHub Repo](https://github.com/mohamedashraftaha/SMART-Fridge.git)
 
 # Hardware Requirements
 * 1 ESP32
@@ -38,7 +40,7 @@ https://github.com/mohamedashraftaha/SMART-Fridge.git
 
 # System Design
 
-![image](https://user-images.githubusercontent.com/75078872/166977931-3fdaec72-9a9d-4ae8-9d69-183ac9be83a4.png)
+![image](https://user-images.githubusercontent.com/75078872/167250785-60003404-1783-4b90-9990-99c25f0cf560.png)
 
 # Physical Connections
 **In Progress**
@@ -54,10 +56,9 @@ Next Steps:
 - we will send the temperature values produced by the temperature sensor to ESP32 to be sent to cayenne to analyze the results
 - we will start working on the GPS as a final step in our project.
 - We are currently working on connecting to telegram bot and WhatsApp Bot
-- we are working on the logic of the pwm that will mimic the AC
+- we are working on the logic of the PWM that will mimic the AC
 
-Prototype Demo: 
-https://drive.google.com/file/d/1nfIpaBxZxsNidFfPM9dbTh3mpdhAGIvq/view?usp=sharing
+[Prototype1 Demo](https://drive.google.com/file/d/1nfIpaBxZxsNidFfPM9dbTh3mpdhAGIvq/view?usp=sharing)
 
 
 # Second Prototype
@@ -71,8 +72,8 @@ Next Steps:
      *  interfacing with the pressure sensor to get the count of stock
      *  interfacing with the GPS module to extract the location of the fridge
 
-Prototype Demo: 
-https://drive.google.com/file/d/1jwTtuIyOp-E0GkUlaRnirRBDJSuKwNcy/view?usp=sharing
+
+[Prototype2 Demo](https://drive.google.com/file/d/1jwTtuIyOp-E0GkUlaRnirRBDJSuKwNcy/view?usp=sharing)
 
 # Final Prototype
  **In Progress**
