@@ -45,3 +45,15 @@ Regarding the ESP32 Wifi module that will be used for HTTP communication with Te
 
 <img width="335" alt="Screen Shot 2022-05-01 at 2 33 29 PM" src="https://user-images.githubusercontent.com/49607596/166146189-a83306f7-a847-4b6a-88af-cb8253317464.png">
 <img width="1094" alt="Screen Shot 2022-05-01 at 2 33 07 PM" src="https://user-images.githubusercontent.com/49607596/166146193-a3aadd99-6d4d-4663-b118-0a985865f75c.png">
+
+# Prototype #2:
+
+In this prototype, we were able to interface the ESP32 with Whatsapp since we found interfacing with Telegram is not compatible with all mobile phones, as it lags when iPhones are used with ESP32. ThingESP and Twilio were used to provide a Whatsapp number to communicate with the board and manage the HTTP requests between the board and Whatsapp. 
+
+Below are screenshots for switching the LED On and Off using Whatsapp.
+
+![C2970FD6-96F0-4A29-89D4-D3174B9929FC](https://user-images.githubusercontent.com/49607596/167261114-76bbe5ee-4156-4e96-adcb-783a9d3403ba.jpg)
+![IMG_9853](https://user-images.githubusercontent.com/49607596/167261118-1dc5c2b9-2044-4dc1-8f68-98f9669cd6ab.PNG)
+
+We are currently developing the code for the temperature sensing part for the LM35 till we acquire the needed temperature sensor. 
+Our next step is integrating each part of the project and testing the functionality.
