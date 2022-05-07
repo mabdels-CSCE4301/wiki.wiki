@@ -5,7 +5,7 @@
 
 
 
-The goal of our project is to implement a SMART Fridge. With our Embedded system, it is much easier for shop owners to **keep track of the capacity** of the products. This is done by contacting the vendors and asking for product supply in case the shop/user has run out of enough stock. Our system also facilitates the maintenance procedures of the fridges, since it provides a sensor that makes sure that the temperature of the fridge is maintained to a certain acceptable value that will preserve the quality of the products stored inside it. We are also using a telegram bot by which we can keep track of the system conditions. Moreover, we are using cayenne which is an IoT analytics platform service that allows you to aggregate, visualize, and analyze live data streams in the cloud, to maintain our system and provide support in case of malfunctions.
+The goal of our project is to implement a SMART Fridge. With our Embedded system, it is much easier for shop owners to **keep track of the capacity** of the products. This is done by contacting the vendors and asking for product supply in case the shop/user has run out of enough stock. Our system also facilitates the maintenance procedures of the fridges, since it provides a sensor that makes sure that the temperature of the fridge is maintained to a certain acceptable value that will preserve the quality of the products stored inside it. We are also using a ~~telegram~~ WhatsApp bot by which we can keep track of the system conditions. Moreover, we are using cayenne which is an IoT analytics platform service that allows you to aggregate, visualize, and analyze live data streams in the cloud, to maintain our system and provide support in case of malfunctions.
 
 # Team Members
 * Mohamed Ashraf Taha
@@ -56,11 +56,24 @@ Next Steps:
 - We are currently working on connecting to telegram bot and WhatsApp Bot
 - we are working on the logic of the pwm that will mimic the AC
 
-Prototype Demo: https://drive.google.com/file/d/1nfIpaBxZxsNidFfPM9dbTh3mpdhAGIvq/view?usp=sharing
+Prototype Demo: 
+https://drive.google.com/file/d/1nfIpaBxZxsNidFfPM9dbTh3mpdhAGIvq/view?usp=sharing
 
 
 # Second Prototype
-**In Progress**
+
+Progress:
+
+In this milestone, we were able to set up the communication between STM32 and ESP32 (which acts as a WiFi module) through UART. We sent the temperature readings, that we achieved from prototype 1 to ESP32. We then configured ESP32 to send these commands to cayenne as well as a WhatsApp Bot. We also completed the logic of mimicking an AC; this is done through the WhatsApp bot continuously sending the temperature readings to the user and if the temperature is below a certain value, we can send a command through WhatsApp to increase the power of the AC. We have 4 options: ac1, ac2, ac3, and ac4. The first one represents 25% of the AC power, the second is 50%, and the last two are 75% and 100%.
+
+Next Steps:
+* We are currently left with:
+     *  interfacing with the pressure sensor to get the count of stock
+     *  interfacing with the GPS module to extract the location of the fridge
+
+Prototype Demo: 
+https://drive.google.com/file/d/1jwTtuIyOp-E0GkUlaRnirRBDJSuKwNcy/view?usp=sharing
+
 # Final Prototype
  **In Progress**
 
