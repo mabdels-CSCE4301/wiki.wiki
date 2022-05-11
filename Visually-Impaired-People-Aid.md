@@ -12,7 +12,7 @@ Ali El Sayed
 Ali Zidan
 
 # Project Idea:
-We are creating an embedded system to help visually impaired people navigate without needing a white cane by sensing approaching obstacles. The belt we will use will have multiple sensors that detects obstacles in 4 different directions and their distances. Once an obstacles is under the threshold distance the buzzers will start emitting a sound, the frequency of that sound will increase as the distance of the object decreases.
+We are creating an embedded system to help visually impaired people navigate without needing a white cane by sensing approaching obstacles. The belt we will use will have multiple sensors that detects obstacles in the 180 degrees in front of the wearer and their distances. Once an obstacles is under the threshold distance the buzzers will start emitting a sound, the frequency of that sound will increase as the distance of the object decreases.
 
 # Hardware components:
 •	STM32 board (L432KC), 1 or more
