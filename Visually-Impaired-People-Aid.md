@@ -42,6 +42,9 @@ We are creating an embedded system to help visually impaired people navigate wit
 # Design Diagram:
 ![EmbeddedProjectDesign](https://user-images.githubusercontent.com/75047331/164745561-d174359f-c464-4637-9b67-45696d2aa02b.PNG)
 
+# Hardware Setup:
+![IMG-2422](https://user-images.githubusercontent.com/75047331/168425949-220bf704-63c5-497a-abc2-6d12a211270d.jpg)
+
 # First prototype:
 
 Progress Update:
@@ -62,4 +65,9 @@ Demo Video Link:
 https://drive.google.com/file/d/1E1_nKRRXoEJW6rlucN_z-orAYR1b-wM6/view?usp=sharing
 
 # Final prototype:
-In progress.
+
+Progress Update:
+We added an extra buzzer so that the sound was more clear. We also tested the belt in a more real world setting, group member Ali El Sayed walked down the department corridor with his eyes closed, relying on the belt for naviation.
+
+Demo Video Link:
+https://drive.google.com/file/d/1FaJuXAE8ZRgQ93hcsdgnMr28tbjL-AHt/view?usp=sharing
