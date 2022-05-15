@@ -48,7 +48,7 @@ The soil humidity sensor measures the humidity of the soil and passes the value 
 
 Link: https://drive.google.com/file/d/1NLi3pRbw3QQ6TR5zaY7wp1ZLpxA08Dm7/view?usp=sharing
 
-![Circuit Diagram](https://drive.google.com/file/d/1NMiy6INuVS7QT_GfE7n64YhwjaKU-vUw/view?usp=sharing)
+![Circuit Diagram](https://i.postimg.cc/wjSSpfbq/circuit-diagram.jpg)
 
 
 
