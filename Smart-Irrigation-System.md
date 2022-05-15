@@ -35,3 +35,10 @@ Firstly, The Analog Digital Converter of the Nucleo board will be configured, an
 
 
 The above pictures represent the components of our system. The first picture is the car or the robot responsible for irrigating the land. The second picture represents the Nucleo Board along with the soil moisture sensor. 
+
+
+
+# Prototype
+The objective of the first prototype is to show the connection of the humidity sensor with our system. The sensor is connected to the board through the VCC and the GND, and the output pin of the sensor is connected to the ADC pin in the board that is configured at pin A0. The reading of the sensors differs according to the humidity level of the soil. The experiment in the video is done on three different samples. The first one has high level of humidity, the second has a medium level of humidity, while the third one has a very low level of humidity (almost no humidity). When the sensor is immersed in the first sample, it reads a value of less than 1000 approximately, but when it is immersed in the second sample, it reads a value that is greater than 1000 and less than 1700 approximately, and for the third sample it reads a value that ranges between 1700 and 4096. This experiment is illustrated in the video below.
+Link: https://youtube.com/shorts/Xeq-Sdl0h7w
+
