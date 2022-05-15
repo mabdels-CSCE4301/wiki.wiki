@@ -43,3 +43,15 @@ The objective of the first prototype is to show the connection of the humidity s
 
 Link: https://youtube.com/shorts/Xeq-Sdl0h7w
 
+# Final Circuit Explanation: 
+The soil humidity sensor measures the humidity of the soil and passes the value to the ADC on pin A0 in the Nucleo board where the value is compared with a threshold in a condition (value > threshold). if the condition is true then the value of the gpio output pin becomes 1 (pin PA12) and the transistor that is connected to the gpio output pin acts as a switch and creates a short circuit (when the value of PA12 is 1   )  that enables the water pump motor to operate and pump water until the condition becomes false. 
+
+Link: https://drive.google.com/file/d/1NLi3pRbw3QQ6TR5zaY7wp1ZLpxA08Dm7/view?usp=sharing
+
+![Circuit Diagram](https://drive.google.com/file/d/1NMiy6INuVS7QT_GfE7n64YhwjaKU-vUw/view?usp=sharing)
+
+
+
+
+
+
