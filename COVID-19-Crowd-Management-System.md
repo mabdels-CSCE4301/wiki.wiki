@@ -1,6 +1,8 @@
 # Overview: COVID-19 Crowd Management System
 
-The idea of this project is to build and implement a crowd management system in large public/private premises to control and monitor the number of people entering and exiting the premises to ensure the public safety of people, especially in global health crises such as COVID-19, in addition to measuring the body temperature. Users can request real-time information and statistics on the number of people and the average body temperature using social networking applications (Telegram).
+The idea of this project is to build and implement a crowd management system in large public/private premises to control and monitor the number of people entering and exiting the premises to ensure the public safety of people, especially in global health crises such as COVID-19, in addition to measuring the body temperature. Users can request real-time information and statistics on the number of people and the average body temperature using a social networking application (WhatsApp).
+
+![image](https://user-images.githubusercontent.com/49607596/168570096-cb128ad7-98bb-4842-b333-cdf12cf4cad4.png)
 
 
 ***
@@ -14,7 +16,7 @@ The idea of this project is to build and implement a crowd management system in 
 
 # Hardware Requirements (In progress):
 * STM32L432KC
-* PIR Motion Sensor
+* PIR Motion Sensor HC-SR501 
 * ESP32 (WiFi Module)
 * Green and Red LEDs
 * Contactless Infrared Thermometer Module - MLX90614.
@@ -22,8 +24,12 @@ The idea of this project is to build and implement a crowd management system in 
 
 # Software Requirements:
 * STM32CubeIDE
-* Telegram
+* WhatsApp Mobile Application
+* ThingESP
+* Twilio
 * TeraTerm
+
+
 
 # Initial System Design:
 ![image](https://user-images.githubusercontent.com/49607596/163704625-507bb0db-3dcf-4bf1-a001-f5ce1426c8ef.png)
@@ -37,7 +43,7 @@ The use case shows how will users interact with the system. User1 enters the pre
 In this milestone, we have tested the components that we are going to use in this project, to ensure that it meets the requirements and can be integrated.
 
 
-When it comes to the PIR motion sensor setup, we used two PIR motion sensors that required power, GND, and output port connected to one of the interfacing modules in the nucleo board. For the entrance sensor, we used UART 1 to increase a counter which will represent the number of people in the mall. On the other hand, for the exit sensor, UART 2 is used which is whenever triggered the counter is decremented. This process is done using interrupts off course. For the sake of the prototype, and LED is used to showcase the change in the counter by changing the delay.
+When it comes to the PIR motion sensor setup, we used two PIR motion sensors that required power, GND, and output port connected to one of the interfacing modules in the Nucleo board. For the entrance sensor, we used UART 1 to increase a counter which will represent the number of people in the mall. On the other hand, for the exit sensor, UART 2 is used which is whenever triggered the counter is decremented. This process is done using interrupts of course. For the sake of the prototype, a LED is used to showcase the change in the counter by changing the delay.
 
 Video Link for the PIR motion sensors demo: https://youtube.com/shorts/tmzkYbuTjeI
 
