@@ -60,5 +60,13 @@ Below are screenshots for switching the LED On and Off using Whatsapp.
 <img width="335" alt="Screen Shot 2022-05-01 at 2 33 29 PM" src="https://user-images.githubusercontent.com/49607596/167261114-76bbe5ee-4156-4e96-adcb-783a9d3403ba.jpg">
 <img width="335" alt="Screen Shot 2022-05-01 at 2 33 29 PM" src="https://user-images.githubusercontent.com/49607596/167261118-1dc5c2b9-2044-4dc1-8f68-98f9669cd6ab.PNG">
 
+# Current Progress:
 We are currently developing the code for interfacing with the temperature sensing part for the LM35 till we acquire the needed temperature sensor . 
 Our next step is integrating each part of the project and testing the functionality.
+
+# Final Prototype:
+## Circuitry:
+## STM32CubeIDE Configurations:
+## Arduino IDE Configurations:
+# References:
+
