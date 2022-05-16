@@ -37,7 +37,9 @@ The idea of this project is to build and implement a crowd management system in 
 # System Use Case:
 ![image](https://user-images.githubusercontent.com/49607596/163706102-9a463473-8e92-43aa-9a12-09ba02402845.png)
 
-The use case shows how will users interact with the system. User1 enters the premise after passing by the infrared contactless temperature sensing point, 2 LEDs indicate if the person's body temperature is within the safe range or not. Since the premise's max. capacity is 5 persons a notification will be sent to users on telegram alarming the users. User2 can ask the Telegram bot about the current number of people in the premise before entering, in addition to the average body temperature.
+The use case shows how will users interact with the system. User1 enters the premise after passing by the infrared contactless temperature sensing point, 2 LEDs indicate if the person's body temperature is within the safe range or not. Since the premise's max. capacity is 5 persons, the user can request information and statistics about the number of people who entered, exited, and are currently on the premise. User2 can ask the Telegram bot about the current number of people in the premise before entering, in addition to the average body temperature.
+A buzzer will start beeping once the capacity is reached.
+
 
 # Prototype #1:
 In this milestone, we have tested the components that we are going to use in this project, to ensure that it meets the requirements and can be integrated.
@@ -48,7 +50,6 @@ When it comes to the PIR motion sensor setup, we used two PIR motion sensors tha
 Video Link for the PIR motion sensors demo: https://youtube.com/shorts/tmzkYbuTjeI
 
 Regarding the ESP32 Wifi module that will be used for HTTP communication with Telegram APIs. We have tested scanning the available Wifi Connections nearby the module. We have also tested the communication between the module and Telegram Bot, as shown below in the screenshot, however there is a delay between sending and receiving the message, in addition to dropping some commands, we are investigating this issue and will be working on it till the next milestone.
-
 
 
 # Prototype #2:
