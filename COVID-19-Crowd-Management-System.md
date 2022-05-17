@@ -27,7 +27,7 @@ The idea of this project is to build and implement a crowd management system in 
 * WhatsApp Mobile Application
 * ThingESP
 * Twilio
-* TeraTerm
+* TeraTerm/Serial/PuTTY
 
 
 
@@ -49,7 +49,7 @@ When it comes to the PIR motion sensor setup, we used two PIR motion sensors tha
 
 Video Link for the PIR motion sensors demo: https://youtube.com/shorts/tmzkYbuTjeI
 
-Regarding the ESP32 Wifi module that will be used for HTTP communication with Telegram APIs. We have tested scanning the available Wifi Connections nearby the module. We have also tested the communication between the module and Telegram Bot, as shown below in the screenshot, however there is a delay between sending and receiving the message, in addition to dropping some commands, we are investigating this issue and will be working on it till the next milestone.
+Regarding the ESP32 Wifi module that will be used for HTTP communication with Telegram APIs. We have tested scanning the available Wifi Connections nearby the module. We have also tested the communication between the module and Telegram Bot, as shown below in the screenshot, however, there is a delay between sending and receiving the message, in addition to dropping some commands, we are investigating this issue and will be working on it till the next milestone.
 
 
 # Prototype #2:
@@ -61,12 +61,27 @@ Below are screenshots for switching the LED On and Off using Whatsapp.
 <img width="335" alt="Screen Shot 2022-05-01 at 2 33 29 PM" src="https://user-images.githubusercontent.com/49607596/167261118-1dc5c2b9-2044-4dc1-8f68-98f9669cd6ab.PNG">
 
 # Current Progress:
-We are currently developing the code for interfacing with the temperature sensing part for the LM35 till we acquire the needed temperature sensor . 
-Our next step is integrating each part of the project and testing the functionality.
+We are currently developing the code for interfacing with the temperature sensing part for the LM35 till we acquire the needed temperature sensor. 
+
+The IR Contactless Temperature is now working and integrated with the LED.
+
 
 # Final Prototype:
+The final prototype consists of two parts:
+
+* MLX90614 communicating with the ESP32 board and the Two indicating LEDs [Green and Red].
+* STM32L432KC board communicating with the ESP32 board and the two PIR motion sensors.
+
+The PIR motion sensors (incrementing and decrementing sensors) communicate with the STM32L432KC Nucleo board through GPIO Pins which get triggered when someone passes by the sensors. A counter gets incremented or decremented according to the motion sensor it passes by. The counter value is passed to the ESP32 board through UART2. 
+
 ## Circuitry:
+
+![image](https://user-images.githubusercontent.com/49607596/168880170-e225fb9c-04ad-4c02-a38d-0f71e47c1e28.png)
+
 ## STM32CubeIDE Configurations:
+
 ## Arduino IDE Configurations:
+
+
 # References:
 
