@@ -47,12 +47,16 @@ The soil moisture sensor measures the moisture level of the soil and passes the 
 Link: https://youtube.com/shorts/bmADEmED0W8?feature=share
 
 # Final Design
-Instead of connecting the water pump directly to the pin as we stated in the initial design we placed a transistor between the pin and the water pump which acts as a switch. When the gpio output pin is 1 the transistor acts as a short circuit and allows the water pump to work.
+Instead of connecting the water pump directly to the pin as we stated in the initial design, we placed a transistor between the pin and the water pump which acts as a switch. When the GPIO output pin is 1 the transistor acts as a short circuit and allows the water pump to work.
 ![Circuit Diagram](https://i.postimg.cc/wjSSpfbq/circuit-diagram.jpg)
 
 # Full Code
-The full code can be found in the following link: https://drive.google.com/drive/folders/1VH0mMngM6qdAlSEMLBueOosA687RfZpc?usp=sharing
+The full code can be found at the following link: https://drive.google.com/drive/folders/1VH0mMngM6qdAlSEMLBueOosA687RfZpc?usp=sharing
 
+# Challenges
+* At the beginning, we obtained a 12-volt water pump which did not work as the maximum voltage the board can generate is 5 volts, so we bought another one which works using only 5-volts. 
+* Using GPIO output pin to provide the motor with voltage when moisture threshold is exceeded did not get the job done, so we had to use a transistor that acts as a switch between 5v or 0v. 
+* Getting the soil and dealing with water was difficult as we created a mess in the class we were experimenting with our project.
 
 
 
