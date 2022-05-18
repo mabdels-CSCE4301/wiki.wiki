@@ -43,10 +43,16 @@ Link for first prototype demo: https://drive.google.com/drive/folders/116t7-Bvyg
 # Second Prototype:
 In this milestone, we managed to get the full materials. We also succeeded in sending numbers from 0 to 10 through the NodeMCU Based ESP826 module. The program writes a new value to thingspeak every 15 seconds. We also discovered that we will not need to use the nucleo board to connect the sensor to the Wi-Fi module since we can directly connect the heart rate sensor to the NodeMCU module. Thus, we have successfully implemented the functionality of sending data to thingspeak. In the next milestone, we will integrate what we have done in this milestone and add to it the functionality of reading data from the heart rate sensor. We will also need to add the functionality of the buzzer to alert the user if the heart rate exceeded some limit.
 
+![WhatsApp Image 2022-05-18 at 1 47 17 PM (1)](https://user-images.githubusercontent.com/57011308/169032132-76b18a0b-0f8e-4c66-a13a-193af9b600d2.jpeg)
 
 # Final Milestone:
-We successfully implemented all the functionalities in this project. The embedded system we have built reads the heart rated of a person. It sends the average of 10 heart rate readings to thingspeak. If the average reading exceeds 130 BPM, the buzzer is powered to notify the user. The program tries to write a new value to thingspeak every 30 seconds. When the data is received, we print "Channel is updated Successfully" to indicate a new value is added. 
+We successfully implemented all the functionalities in this project. The embedded system we have built reads the heart rated of a person. It sends the average of 10 heart rate readings to thingspeak. If the average reading exceeds 130 BPM, the buzzer is powered to notify the user. The program tries to write a new value to thingspeak every 30 seconds. When the data is received, we print "Channel is updated Successfully" to indicate a new value is added. Thingspeak also sends an alert email if it reads heart rate above 130. Below is a screenshot of the email.
 
+![WhatsApp Image 2022-05-18 at 1 55 59 PM](https://user-images.githubusercontent.com/57011308/169033169-5b589d72-41b0-4557-929d-90eda8a71811.jpeg)
+
+This is our final circuit.
+
+![WhatsApp Image 2022-05-18 at 1 51 39 PM](https://user-images.githubusercontent.com/57011308/169032677-2196be29-c8f3-465e-a216-3ae4ecac4672.jpeg)
 
 # Demo:
 https://drive.google.com/file/d/1YnGqL230fhEegab0TUBHCttQpqF6ocsf/view?usp=sharing
@@ -54,5 +60,9 @@ https://drive.google.com/file/d/1YnGqL230fhEegab0TUBHCttQpqF6ocsf/view?usp=shari
 # References:
 https://how2electronics.com/ecg-monitoring-with-ad8232-ecg-sensor-arduino/
 
-# Code:
+# Code for the second prototype:
+[ttps://ideone.com/vqUKGv](https://ideone.com/vqUKGv)
+
+
+# Code for the final milestone:
 https://ideone.com/OOk3Ga
