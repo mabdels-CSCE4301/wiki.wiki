@@ -10,6 +10,8 @@ Mahmoud Elsayed
 
 Yahya Saad
 
+# Introduction
+
 ## Project Description
 In this project, we will create a voice controlled Dagu Thumper. That is, using simple commands, we will be able to control the direction, speed, and duration of the action taken by the Thumper. The interpretation of the voice commands will be done by an AI model, pretrained on similar data. Further, the Thumper will be acknowledging/confirming the received command by saying out loud what it is going to do. 
 
@@ -73,10 +75,26 @@ A velocity with magnitude 0 is passed to the thumper’s driver.
 
 * Microphone
 
+## 
 
-## Phase 1:
+# Phase 1:
 
 Updatad Design:
+
+* STM32CubeIDE
+STEM32CubeIDE is a part of the STM32Cube software ecosystem. It is an advanced C/C++ development platform with the following features: 
+1.	Code editing
+1. Peripheral configuration and code generation
+1. Code compilation
+1. Debug features
+It is based on the following software frameworks: 
+1. Eclipse/CDT framework
+1. GCC toolchain for development
+1. GDB for debugging
+
+
+
+
 
 
 
