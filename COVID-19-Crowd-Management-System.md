@@ -97,8 +97,9 @@ The following libraries were installed in Arduino IDE to configure the ESP32 Mod
 * ESP32
 * ThingESP
 
+Code Link: https://drive.google.com/file/d/16ylGlSvIto8L5xLbqtjv3TSYYy3n8Bqx/view?usp=sharing
 ## Video Demo:
-
+https://drive.google.com/file/d/1c_BcdRc3MPh9sIfrmGcqOEj6FWhmDXP9/view?usp=sharing
 # References:
 https://www.arduino.cc/
 https://thingesp.siddhesh.me/
