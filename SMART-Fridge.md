@@ -1,9 +1,7 @@
 # System Description
 
 
-![image](https://user-images.githubusercontent.com/75078872/166977531-cfe680f6-426d-48f2-8a11-178a2daf2e73.png)
-
-
+![image](https://user-images.githubusercontent.com/75078872/169043997-96f10a74-8637-4ba5-828a-3c53a6c2aac6.png)
 
 The goal of our project is to implement a SMART Fridge. With our Embedded system, it is much easier for shop owners to **keep track of the capacity** of the products. This is done by contacting the vendors and asking for product supply in case the shop/user has run out of enough stock. Our system also facilitates the maintenance procedures of the fridges, since it provides a sensor that makes sure that the temperature of the fridge is maintained to a certain acceptable value that will preserve the quality of the products stored inside it. We are also using a ~~telegram~~ WhatsApp bot by which we can keep track of the system conditions. Moreover, we are using cayenne which is an IoT analytics platform service that allows you to aggregate, visualize, and analyze live data streams in the cloud, to maintain our system and provide support in case of malfunctions.
 
@@ -22,8 +20,7 @@ The goal of our project is to implement a SMART Fridge. With our Embedded system
 * 1 STM32L432KC
 * 1 LM35DZ (Temperature Sensor)
 * 1 LEDs
-* 1 MS5540C (Pressure Sensor)
-* 1 HMC5883L (GPS module)
+* 1 Force Sensitive Resistor (FSR)
 * 1 RKI3141        IR Infrared Obstacle Avoidance Sensor
 * 3 10KΩ Resistors
 * 3 800Ω Resistors
@@ -35,15 +32,12 @@ The goal of our project is to implement a SMART Fridge. With our Embedded system
 * Keil uVision
 * TeraTerm
 * Arduino IDE
-* FreeRTOS
-* CMSIS_V2
+* Twilio Sandbox for WhatsApp
+
 
 # System Design
 
-![image](https://user-images.githubusercontent.com/75078872/167250785-60003404-1783-4b90-9990-99c25f0cf560.png)
-
-# Physical Connections
-**In Progress**
+![image](https://user-images.githubusercontent.com/75078872/169044547-e466cb5d-cf71-4ddc-9061-9715836a58df.png)
 
 # First Prototype
 
@@ -77,6 +71,14 @@ Next Steps:
 
 # Final Prototype
  **In Progress**
+## STM32CubeMx Pin Configurations
+
+# Physical Connections
+**In Progress**
+
+
+# Challenges
+**In Progress**
 
 # Limitations
 **In Progress**
@@ -86,3 +88,4 @@ Next Steps:
 2. [ESP32 WhatsApp ](https://www.youtube.com/watch?v=in3W1d_BpXw)
 3. [ThingESP Platform](https://github.com/SiddheshNan/ThingESP-Arduino-Library)
 4. [LM35DZ Datasheet](https://www.ti.com/lit/ds/symlink/lm35.pdf)
+5. [Twilio Sandbox for whatsapp](https://www.twilio.com/docs/whatsapp/sandbox)
