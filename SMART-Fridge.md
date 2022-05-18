@@ -72,11 +72,15 @@ Next Steps:
 # Final Prototype
  **In Progress**
 ## STM32CubeMx Pin Configurations
+![image](https://user-images.githubusercontent.com/75078872/169050970-e8ecce5b-96a2-4ccf-823d-f7633cbab042.png)
+![image](https://user-images.githubusercontent.com/75078872/169051106-6afce586-c03b-408e-9f66-605039878ae8.png)
+![image](https://user-images.githubusercontent.com/75078872/169051167-a3d70fce-b2b7-41cb-affa-3de3c33d3485.png)
 
-# Physical Connections
+
+## Physical Connections
 **In Progress**
 
-
+------
 # Challenges
 **In Progress**
 
