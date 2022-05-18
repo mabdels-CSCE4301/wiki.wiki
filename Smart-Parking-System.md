@@ -16,12 +16,11 @@ only if there is an available slot.
 # Hardware Components
 * LCD I2C 16*2
 * IR proximity sensors
-* 2 Servo Motors
-* 4 LEDS
+* 5 LEDS
 * STM32 nucleoboard
 * Breadboard
 * Jumper wires
-* Esp board
+* Esp32 board
 
 
 
