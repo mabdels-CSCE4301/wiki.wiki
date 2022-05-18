@@ -5,7 +5,7 @@
 # Project Idea
 The idea is to build an embedded localization system that can be attached to any device (e.g., robots, drones, and many other objects) for tracking purposes. This is to be accomplished through using a GPS sensor for getting the device's location, and a GSM module to send the location data to the cloud (ThingSpeak). The uploaded location will then be plotted on Google Maps.
 
-# Hardware Requirements
+# Initial Hardware Requirements
 * 1 SIM808 GPS-GSM-GPRS Module
 * 1 GSM Antenna
 * 1 GPS Antenna
@@ -33,3 +33,23 @@ The following diagram represents the connections required to implement the GPS T
 
 In this Diagram, the SIM808 module is connected to UART1 of the STM32 nucleo board via its TX and RX pins (D1 and D0, respectively). 
 A 3.7 battery, GSM Antenna, and GPS Antenna are also connected to the SIM808 module through the illustrated pins.
+
+# First Prototype
+In this phase, the above hardware components are being tested as follows:
+1. checking if GSM Module is working using AT commands 
+2. checking if GPS is communicating coordinates to the GSM module
+Unfortunately, the SIM808 GPS-GSM-GPRS Module did not function. It even failed to respond to "AT" command. 
+Therefore, we used another GSM module (ROHS 800C GSM-GPRS-BT shield) and intended to use Satellite data (using RSSI signals) instead of GPS. Also, we used another STM32 NUCLEO board of number F303K8.
+We connected TX of GSM module with RX of nucleo board, RX of GSM with TX of nucleo board, GND and VCC of GSM with GND and 5V of nucleo, and a 3.7 battery with GSM. Then, we sent AT commands from nucleo board to GSM module, and it worked fine. Also, we inserted the SIM card and tried contacting it using AT commands of calls and it was working properly. 
+
+# Second Prototype
+This is more of a software phase.
+In this phase, we created a ThingSpeak account and established a channel with the two fields needed to communicate the Satellite data in the form of Longitude and Latitude. We used MATLAB to plot the received data on maps (just a snippet of the location), and used Java script with Google Maps and ThingSpeak APIs to plot a live location.
+Our mission now is to be able to actually send the data from GSM module to ThingSpeak in the first place.
+
+# Final Prototype
+In the final phase, we managed to send Satellite data (using RSSI signals) to ThingSpeak. This is done through sending a specific sequence of AT commands to establish a TCP connection and send Longitude and Latitude through a GET request.
+
+# Demo
+
+# References
