@@ -75,6 +75,7 @@ Our main issue right now is that the physical connections of the wires are very 
 ## Connections
 <img src="https://i.ibb.co/wz1ccxH/IMG-2030.jpg" width="1000">
 
+# MS3
 
 
 
