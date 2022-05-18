@@ -92,6 +92,9 @@ In the diagram below you can see the connections between the ADC and both the se
 ## code:
 <img width="992" alt="Screen Shot 2022-05-07 at 12 06 17 AM" src="https://user-images.githubusercontent.com/78804380/167222233-581e81e4-bf7f-460b-b6f9-a0d1870416f2.png">
 
+## Final Milestone
+
+## Technical Challenges
 
 
 
