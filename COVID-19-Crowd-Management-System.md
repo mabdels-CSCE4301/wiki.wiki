@@ -16,12 +16,17 @@ The idea of this project is to build and implement a crowd management system in 
 
 # Hardware Requirements (In progress):
 * STM32L432KC
+![](https://cdn.shopify.com/s/files/1/0672/9409/products/NUCLEO-L432KC_1024x1024.jpg?v=1631153932)
 * PIR Motion Sensor HC-SR501 
+![](https://5.imimg.com/data5/GT/VU/MY-66278010/hc-sr501-pir-motion-sensor-500x500.jpg)
 * ESP32 (WiFi Module)
+![](https://media.elektor.com/media/catalog/product/cache/9cc822bfc6a57f9729d464b8b5e0e0df/j/o/joy-it-nodemcu-esp32-development-board.png)
 * Green and Red LEDs
+![](https://previews.123rf.com/images/photoman/photoman0907/photoman090700124/5173280-green-red-led-close-up-shot.jpg)
 * Contactless Infrared Thermometer Module - MLX90614.
+![](http://cdn.shopify.com/s/files/1/0672/9409/products/MLX90614_infrared_thermometer_large.jpg?v=1591884237)
 * Jumper Wires
-
+![](https://upload.wikimedia.org/wikipedia/commons/5/5c/A_few_Jumper_Wires.jpg)
 # Software Requirements:
 * STM32CubeIDE
 * WhatsApp Mobile Application
