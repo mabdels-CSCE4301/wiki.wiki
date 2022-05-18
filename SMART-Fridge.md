@@ -21,7 +21,6 @@ The goal of our project is to implement a SMART Fridge. With our Embedded system
 * 1 LM35DZ (Temperature Sensor)
 * 1 LEDs
 * 1 Force Sensitive Resistor (FSR)
-* 1 RKI3141        IR Infrared Obstacle Avoidance Sensor
 * 3 10KΩ Resistors
 * 3 800Ω Resistors
 * Breadboard
@@ -49,7 +48,7 @@ Next Steps:
 - We are currently trying a more suitable pressure sensor for our project
 - we will send the temperature values produced by the temperature sensor to ESP32 to be sent to cayenne to analyze the results
 - we will start working on the GPS as a final step in our project.
-- We are currently working on connecting to telegram bot and WhatsApp Bot
+- We are currently working on connecting to WhatsApp Bot
 - we are working on the logic of the PWM that will mimic the AC
 
 [Prototype1 Demo](https://drive.google.com/file/d/1nfIpaBxZxsNidFfPM9dbTh3mpdhAGIvq/view?usp=sharing)
@@ -77,15 +76,22 @@ Next Steps:
 ![image](https://user-images.githubusercontent.com/75078872/169051167-a3d70fce-b2b7-41cb-affa-3de3c33d3485.png)
 
 
-## Physical Connections
-**In Progress**
+## Physical Connections: Circuitry and Setup
+![image](https://user-images.githubusercontent.com/75078872/169065455-9bd09faa-bfea-479f-a878-0cf0e03b4688.png)
+![image](https://user-images.githubusercontent.com/75078872/169065518-c2fcd81a-1d00-4373-acbd-8134ae502933.png)
 
 ------
 # Challenges
-**In Progress**
+1. We first started by using the pressure sensor MS5540C, but unfortunately this sensor wasn't fit for our project purposes. So we decided to use an FSR (force-sensitive resistor) and we were able to successfully interface with this sensor.
+2. Having to use ESP32 and configuring it as a WiFi module, and connecting to WhatsApp Bot using Twilio API, since we had to learn how to deal with Twilio and the WhatsApp bot as well as ESPThing, which is a library that utilizes the use of the WhatsApp bot.
 
 # Limitations
-**In Progress**
+1. Having to use ESP32 as a WiFi module, thus increasing the size and complexity of our circuitry.
+2. Using a LED to mimic the AC.
+
+# Future Work
+1. Using a GPS module to track the location of the Fridge to make it easier for our vendors to know which fridge is out of stock.
+2. Configuring WhatsApp to automatically call the vendors instead of just sending reminders to the fridge owner.
 
 # References
 1. [ESP32 Telegram](https://randomnerdtutorials.com/telegram-control-esp32-esp8266-nodemcu-outputs/)
