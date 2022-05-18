@@ -15,8 +15,8 @@ The project is currently implemented for gym use but can be extended to home use
 
 # Hardware Components:
  * STM32L432KC
- * Heart rate pulse sensor
- * Wi-Fi module
+ * Heart rate sensor - ECG Module AD8232
+ * Wi-Fi module - NodeMCU Based ESP8266 Development Kit
  * Wires
  * Buzzer
  * Bread board
@@ -40,4 +40,5 @@ In this milestone, we wrote the code for the project and tested some of its func
 Link for first prototype demo: https://drive.google.com/drive/folders/116t7-BvygIgo_qdaVKX7EyjBcumqv7Lo?usp=sharing
 
 
-***
+# Second Prototype:
+In this milestone, we managed to get the full materials. We also succeeded in sending numbers from 0 to 10 through the NodeMCU Based ESP826 module. We also discovered that we will not need to use the nucleo board to connect the sensor to the Wi-Fi module since we can directly connect the heart rate sensor to the NodeMCU module.
