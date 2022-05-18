@@ -30,6 +30,7 @@ only if there is an available slot.
 ![image](https://user-images.githubusercontent.com/51237986/164992210-31e982f4-d5d3-48be-8f0f-bc58e49a3422.png)
 ![image](https://user-images.githubusercontent.com/51237986/164992218-e6c1d9ec-3aa2-426f-9fa8-ce12fd9790e4.png)
 ![image](https://user-images.githubusercontent.com/51237986/164992226-44ebd129-47d0-40c8-8099-af63b0a3d64b.png)
+![image](https://user-images.githubusercontent.com/73145648/169067146-3869b607-a58f-4d78-bbaf-e9c291ee9236.png)
 
 
 # Software Components
@@ -61,6 +62,16 @@ Pin3: connected to a 10k potentiometer to control the contrast
 The module has 2 modes of operation: 4 bit mode and 8 bit mode. For this project we used the 4 bit mode due to the limitation in number of pins.
 
 # Final Demo
+We added the last part of our project, a flutter based application that connects to a firebase firestore database that is mapped to our 3 parking spaces. When a parking space is available, the application shows a green spot for that space and red if the spot is taken.
+
+Our Application UI:
+
+![image](https://user-images.githubusercontent.com/73145648/169067718-6205490d-e661-42df-9501-badfe5e8007a.png)
+
+What the firestore cloud database looks like:
+
+<img width="944" alt="image" src="https://user-images.githubusercontent.com/73145648/169067611-a66262e1-d434-4855-a270-cc527c0f6ba9.png">
+
 
 # Challenges
 
