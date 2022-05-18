@@ -100,10 +100,39 @@ Note: The beat analysis code works fine on Linux and Windows computers, but on t
 \* Prototype 2 code is available on the [Github Repo](https://github.com/shgabr/Beat-Punch)
 
 # Final Prototype
- **In Progress**
+
+In the final prototype, we added a DFPlayer module after being unable to play good quality music using DAC and TRRS module. The DFPlayer reads the music files from an SD card and plays it over a 3W speaker. 
+
+So, now the MicroSD card adapter is responsible for taking a specific format of the beats files *.txt, which is used to light the LEDs on each beat.
+
+The user has the ability to choose which music file to play using 2 push buttons, and the beats file with the same name is chosen. 
+
+Note: We changed the LCD to another nucleo board due to the limitations of the pins. Now, we have 2 nucleo boards which communicate over UART. One is responsible for the training playing music, and applying beats, and the other is responsible for displaying the message recieved from the UART over the LCD.
+
+## Final Prototype Connections:
+
+![File_000](https://user-images.githubusercontent.com/50206867/169003816-58fc8769-7580-41f2-a1b0-a6ffccd2ed38.png)
+
+
+### The Final Hardware used in the project:
+- 2 STM32 l432 nucleo boards
+- 3 push buttons
+- 3 LEDs
+- 3 1kΩ resistors
+- Micro SD card module
+- DFPlayer
+- 2 microSD
+- 3W Speaker
+- LCD Screen
+- Potentiometer 
+- Wires & Jumpers
+
+[Demo Link](https://youtu.be/O_sArSq9wAU)
+
+\* Final Prototype code is available on the [Github Repo](https://github.com/shgabr/Beat-Punch) inside the "finalPrototype" folder
 
 # Limitations
-**In Progress**
+- LCD communication can be unreliable
 
 # References
 
