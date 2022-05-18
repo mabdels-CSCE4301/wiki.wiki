@@ -77,5 +77,24 @@ Our main issue right now is that the physical connections of the wires are very 
 
 # MS3
 
+As a result of the physical connections being shaky from the second milestone, we had to weld pins to the headers of the NFC module and the LCD. 
+
+For our final deliverable, we connected the LCD to the microcontroller using 7 GPIO pins to send the user status to the display.
+
+In short, our system works as follows: 
+- A user scans his/her ID. 
+- The NFC module reads the ID and sends it to the ESP32 module. 
+- The module connects to the WiFi and sends GET requests to our web portal, authenticating the ID. 
+- A status is sent back to the microcontroller which then maps it to an output message onto the LCD.
+
+
+## Initial state
+<img src="https://i.ibb.co/6NKNRpW/Whats-App-Image-2022-05-18-at-1-44-59-PM.jpg" width="1000">
+
+## User Found
+<img src="https://user-images.githubusercontent.com/63199469/169032094-b6b7bc5a-7101-41d4-9ce9-30beef38b7c7.png" width="1000">
+
+## User Not Found
+<img src="https://i.ibb.co/5B6MdqV/Whats-App-Image-2022-05-18-at-1-45-00-PM.jpg" width="1000">
 
 
