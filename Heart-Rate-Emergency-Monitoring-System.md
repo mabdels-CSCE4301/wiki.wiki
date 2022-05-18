@@ -53,3 +53,6 @@ https://drive.google.com/file/d/1YnGqL230fhEegab0TUBHCttQpqF6ocsf/view?usp=shari
 
 # References:
 https://how2electronics.com/ecg-monitoring-with-ad8232-ecg-sensor-arduino/
+
+# Code:
+https://ideone.com/OOk3Ga
