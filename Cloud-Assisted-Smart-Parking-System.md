@@ -47,8 +47,18 @@ only if there is an available slot.
 We were able to hook up all IR sensors needed with a corresponding led output to each that's used as a parking space
 
 # Prototype 2 Updates
-We attached an LCD monitor module in order to show drivers when entering to park how many spaces are available for parking. 
-<img width="610" alt="image" src="https://user-images.githubusercontent.com/73145648/169066079-48d9b51f-5e5e-41d6-bdf1-3de982bc0603.png">
+We attached an LCD monitor module in order to show drivers when entering to park how many spaces are available for parking.
+
+Used LCD:
+LCD 1602A
+
+![image](https://user-images.githubusercontent.com/73145648/169066475-68c5988e-4c35-4e3f-9e1a-726fcbe5c822.png)
+
+Pin 1: connected to GND
+Pin 2: connected to 5V
+Pin3: connected to a 10k potentiometer to control the contrast
+4 pins were used for data transmitting
+The module has 2 modes of operation: 4 bit mode and 8 bit mode. For this project we used the 4 bit mode due to the limitation in number of pins.
 
 # Final Demo
 
