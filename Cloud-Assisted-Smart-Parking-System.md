@@ -40,9 +40,17 @@ only if there is an available slot.
 
 
 # System Design
-![InitialDesign ](https://user-images.githubusercontent.com/51237986/164992127-dde04436-d6ec-4d35-a176-88008608a6ad.png)
+<img width="610" alt="image" src="https://user-images.githubusercontent.com/73145648/169063067-25bb8e79-8fc0-4199-bdcb-f112339aedb0.png">
 
 
 # Prototype 1 Update
 We were able to hook up all IR sensors needed with a corresponding led output to each that's used as a parking space
 
+# Prototype 2 Updates
+
+
+# Final Demo
+
+# Challenges
+
+# Results
