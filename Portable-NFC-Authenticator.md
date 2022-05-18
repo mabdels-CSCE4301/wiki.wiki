@@ -87,6 +87,9 @@ In short, our system works as follows:
 - The module connects to the WiFi and sends GET requests to our web portal, authenticating the ID. 
 - A status is sent back to the microcontroller which then maps it to an output message onto the LCD.
 
+Link to Project: https://github.com/AdhamHegazy/portable-nfc-authenticator/tree/ms3
+
+Link to Portal: https://portableauth.pythonanywhere.com/
 
 ## Initial state
 <img src="https://i.ibb.co/6NKNRpW/Whats-App-Image-2022-05-18-at-1-44-59-PM.jpg" width="1000">
