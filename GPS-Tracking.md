@@ -35,10 +35,11 @@ In this Diagram, the SIM808 module is connected to UART1 of the STM32 nucleo boa
 A 3.7 battery, GSM Antenna, and GPS Antenna are also connected to the SIM808 module through the illustrated pins.
 
 # First Prototype
-In this phase, the above hardware components are being tested as follows:
+In this phase, the above hardware components were being tested as follows:
 1. checking if GSM Module is working using AT commands 
-2. checking if GPS is communicating coordinates to the GSM module
-Unfortunately, the SIM808 GPS-GSM-GPRS Module did not function. It even failed to respond to "AT" command. 
+2. checking if GPS is communicating coordinates to the GSM module.
+
+We used the nucleo board to send the AT commands to GSM module. Unfortunately, the SIM808 GPS-GSM-GPRS Module did not function. It even failed to respond to "AT" command. No data were received.
 Therefore, we used another GSM module (ROHS 800C GSM-GPRS-BT shield) and intended to use Satellite data (using RSSI signals) instead of GPS. Also, we used another STM32 NUCLEO board of number F303K8.
 We connected TX of GSM module with RX of nucleo board, RX of GSM with TX of nucleo board, GND and VCC of GSM with GND and 5V of nucleo, and a 3.7 battery with GSM. Then, we sent AT commands from nucleo board to GSM module, and it worked fine. Also, we inserted the SIM card and tried contacting it using AT commands of calls and it was working properly. 
 
