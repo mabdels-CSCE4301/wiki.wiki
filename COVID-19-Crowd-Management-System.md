@@ -78,10 +78,14 @@ The PIR motion sensors (incrementing and decrementing sensors) communicate with 
 
 ![image](https://user-images.githubusercontent.com/49607596/168880170-e225fb9c-04ad-4c02-a38d-0f71e47c1e28.png)
 
-## STM32CubeIDE Configurations:
+## STM32CubeIDE Configurations & Code:
 
-## Arduino IDE Configurations:
+## Arduino IDE Configurations & Code:
 
+## Video Demo:
 
 # References:
+https://www.arduino.cc/
+https://thingesp.siddhesh.me/
+https://www.twilio.com/
 
