@@ -78,7 +78,11 @@ Next Steps:
 
 ## Physical Connections: Circuitry and Setup
 ![image](https://user-images.githubusercontent.com/75078872/169065455-9bd09faa-bfea-479f-a878-0cf0e03b4688.png)
+---
 ![image](https://user-images.githubusercontent.com/75078872/169065518-c2fcd81a-1d00-4373-acbd-8134ae502933.png)
+---
+![image](https://user-images.githubusercontent.com/75078872/169083699-6cb2ffaa-cddc-4bbc-94e2-1dc155c9a9e8.png)
+
 
 ------
 # Challenges
