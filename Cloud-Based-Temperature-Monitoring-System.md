@@ -106,7 +106,13 @@ Finally, we integrated all the components with one another on a logical as well 
    ![073ec623-eee3-4f76-9e29-5d4731295c4c](https://user-images.githubusercontent.com/57135988/168792044-6e02b177-0867-490c-ab06-0596ca2ac431.jpg)
 
   
- # Demo
+# Challenges
+During our work on this project, we faced some challanges and these can be found below:
+1. The first challenge was to properly establish communication between ESP32 and STM32. Although we could 'send' the data in both directions easily, processing it was difficult due to the presense of interefernce from previously unread messages. To resovle this, we had to design a pattern of sending and receiving to indicate the beginning and ending of each message.
+2. As mentioned in Milestone1, we faced some issues using the ESP8266 module. Unfortunately, we could not find a supporting library for it to run with STM32 so to resolve this we used ESP32 instead.
+3. Another challenge was syncrhonising both boards with one another. Initially, the STM32 would send readings at a much faster pace than the ESP32 could handle. This is because the ESP32 had to reach out to multiple cloud components, which is way more time consuming than reading sensory data. To fix this, we had to introduce a delay after each temperature reading so that we do not cram the buffer.
+
+# Demo
 https://drive.google.com/file/d/18jYKHunv-IRmolrnapk2w01kBi7utryA/view?usp=sharing
   
 # References
