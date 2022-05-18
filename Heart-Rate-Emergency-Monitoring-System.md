@@ -45,7 +45,7 @@ In this milestone, we managed to get the full materials. We also succeeded in se
 
 
 # Final Milestone:
-We successfully implemented all the functionalities in this project. The embedded system we have built reads the heart rated of a person. It sends the average of 10 heart rate readings to thingspeak. If the average reading exceeds 130 PBM, the buzzer is powered to notify the user. The program tries to write a new value to thingspeak every 30 seconds. When the data is received, we print "Channel is updated Successfully" to indicate a new value is added. 
+We successfully implemented all the functionalities in this project. The embedded system we have built reads the heart rated of a person. It sends the average of 10 heart rate readings to thingspeak. If the average reading exceeds 130 BPM, the buzzer is powered to notify the user. The program tries to write a new value to thingspeak every 30 seconds. When the data is received, we print "Channel is updated Successfully" to indicate a new value is added. 
 
 
 # Demo:
