@@ -14,7 +14,6 @@ The project is currently implemented for gym use but can be extended to home use
 
 
 # Hardware Components:
- * STM32L432KC
  * Heart rate sensor - ECG Module AD8232
  * Wi-Fi module - NodeMCU Based ESP8266 Development Kit
  * Wires
@@ -23,7 +22,7 @@ The project is currently implemented for gym use but can be extended to home use
 
 
 # Software components:
- * STM CubeIDE
+ * Arduino IDE
  * ThingSpeak
  * TeraTerm
 
@@ -63,7 +62,7 @@ https://drive.google.com/file/d/1YnGqL230fhEegab0TUBHCttQpqF6ocsf/view?usp=shari
 
 
 # Code for the final milestone:
-https://ideone.com/OOk3Ga
+https://ideone.com/mDqFn4
 
 # References:
 https://how2electronics.com/ecg-monitoring-with-ad8232-ecg-sensor-arduino/
