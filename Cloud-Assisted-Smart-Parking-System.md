@@ -47,7 +47,8 @@ only if there is an available slot.
 We were able to hook up all IR sensors needed with a corresponding led output to each that's used as a parking space
 
 # Prototype 2 Updates
-
+We attached an LCD monitor module in order to show drivers when entering to park how many spaces are available for parking. 
+<img width="610" alt="image" src="https://user-images.githubusercontent.com/73145648/169066079-48d9b51f-5e5e-41d6-bdf1-3de982bc0603.png">
 
 # Final Demo
 
