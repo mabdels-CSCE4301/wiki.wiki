@@ -46,3 +46,10 @@ In this milestone, we managed to get the full materials. We also succeeded in se
 
 # Final Milestone:
 We successfully implemented all the functionalities in the project. The embedded system we have built reads the heart rated of a person. It sends average of the heart rate readings to thingspeak. If the average reading exceeds 130 PBM, the buzzer notifies the user.
+
+
+# Demo:
+https://drive.google.com/file/d/1YnGqL230fhEegab0TUBHCttQpqF6ocsf/view?usp=sharing
+
+# References:
+https://how2electronics.com/ecg-monitoring-with-ad8232-ecg-sensor-arduino/
