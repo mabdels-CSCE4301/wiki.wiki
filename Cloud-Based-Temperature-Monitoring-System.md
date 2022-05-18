@@ -37,7 +37,8 @@ The DS3231 will be connected to the STM32 over I2C. It will be sending the tempe
 
 Another pipeline that would be concurrently running  is the processing of the Telegram messages. Periodically, we check if there are any new messages received by the Telegram Bot and if so, we process them in order. 
 
-![ES-Project-Milestone2-temp drawio](https://user-images.githubusercontent.com/57135988/168786657-2520e7dd-c7fc-4bb8-8471-13d46233bd0f.png)
+![ES-Project-Temp-System-Design drawio](https://user-images.githubusercontent.com/57135988/169027986-59775d42-93c0-4569-8ad1-9f073c202bc3.png)
+
 
 # First Prototype
 For the stage, we made a slight modification which is using ESP32 instead of ESP-8266. We were not able to find ESP-8266 available so we decided to use ESP32 instead because it provides pretty much the same functionality (connecting to Wifi and send/receive from the cloud). In this prototype, we managed to establish communication with the ThinkSpeak channel and save the temperature values to it. The streaming data could be viewed as a plot or as time-series data, which can be used for machine learning / data analytics
