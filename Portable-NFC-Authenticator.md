@@ -75,7 +75,7 @@ Our main issue right now is that the physical connections of the wires are very 
 ## Connections
 <img src="https://i.ibb.co/wz1ccxH/IMG-2030.jpg" width="1000">
 
-# MS3
+# Final Milestone
 
 As a result of the physical connections being shaky from the second milestone, we had to weld pins to the headers of the NFC module and the LCD. 
 
