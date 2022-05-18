@@ -79,19 +79,25 @@ A velocity with magnitude 0 is passed to the thumper’s driver.
 
 # Phase 1:
 
-Updatad Design:
+1.  STM32CubeIDE
 
-* STM32CubeIDE
+
 STEM32CubeIDE is a part of the STM32Cube software ecosystem. It is an advanced C/C++ development platform with the following features: 
+
 1.	Code editing
 1. Peripheral configuration and code generation
 1. Code compilation
 1. Debug features
+
 It is based on the following software frameworks: 
+
 1. Eclipse/CDT framework
 1. GCC toolchain for development
 1. GDB for debugging
 
+
+
+Updatad Design:
 
 
 
