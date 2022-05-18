@@ -37,7 +37,8 @@ only if there is an available slot.
 # Software Components
 * STM32 CubeMX
 * Keil uVision
-* TeraTerm
+* Arduino
+* ESP32 Dev Kit
 
 
 # System Design
