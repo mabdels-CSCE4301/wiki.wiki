@@ -41,4 +41,8 @@ Link for first prototype demo: https://drive.google.com/drive/folders/116t7-Bvyg
 
 
 # Second Prototype:
-In this milestone, we managed to get the full materials. We also succeeded in sending numbers from 0 to 10 through the NodeMCU Based ESP826 module. We also discovered that we will not need to use the nucleo board to connect the sensor to the Wi-Fi module since we can directly connect the heart rate sensor to the NodeMCU module.
+In this milestone, we managed to get the full materials. We also succeeded in sending numbers from 0 to 10 through the NodeMCU Based ESP826 module. We also discovered that we will not need to use the nucleo board to connect the sensor to the Wi-Fi module since we can directly connect the heart rate sensor to the NodeMCU module. Thus, we have successfully implemented the functionality of sending data to thingspeak. In the next milestone, we will integrate what we have done in this milestone and add to it the functionality of reading data from the heart rate sensor. We will also need to add the functionality of the buzzer to alert the user if the heart rate exceeded some limit.
+
+
+# Final Milestone:
+We successfully implemented all the functionalities in the project. The embedded system we have built reads the heart rated of a person. It sends average of the heart rate readings to thingspeak. If the average reading exceeds 130 PBM, the buzzer notifies the user.
