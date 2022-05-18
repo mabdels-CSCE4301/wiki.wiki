@@ -51,6 +51,11 @@ Our mission now is to be able to actually send the data from GSM module to Thing
 # Final Prototype
 In the final phase, we managed to send Satellite data (using RSSI signals) to ThingSpeak. This is done through sending a specific sequence of AT commands to establish a TCP connection and send Longitude and Latitude through a GET request.
 
-# Demo
+# Full Code 
+https://drive.google.com/drive/folders/1fYAEOvQGCm2GnaPh5HqQm9Fve6Lk8gcW?usp=sharing
 
 # References
+https://www.sparkfun.com/datasheets/Cellular%20Modules/AT_Commands_Reference_Guide_r0.pdf
+https://www.induo.com/wp-content/uploads/2014/03/at-kommandon-conel-router.pdf
+https://how2electronics.com/send-gsm-sim800-900-gprs-data-thingspeak-arduino/
+
