@@ -57,8 +57,6 @@ This is our final circuit.
 # Demo:
 https://drive.google.com/file/d/1YnGqL230fhEegab0TUBHCttQpqF6ocsf/view?usp=sharing
 
-# References:
-https://how2electronics.com/ecg-monitoring-with-ad8232-ecg-sensor-arduino/
 
 # Code for the second prototype:
 [ttps://ideone.com/vqUKGv](https://ideone.com/vqUKGv)
@@ -66,3 +64,6 @@ https://how2electronics.com/ecg-monitoring-with-ad8232-ecg-sensor-arduino/
 
 # Code for the final milestone:
 https://ideone.com/OOk3Ga
+
+# References:
+https://how2electronics.com/ecg-monitoring-with-ad8232-ecg-sensor-arduino/
