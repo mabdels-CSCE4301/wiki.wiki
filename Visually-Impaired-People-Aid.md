@@ -21,15 +21,13 @@ We are creating an embedded system to help visually impaired people navigate wit
 
 •	Cables
 
-•	HC-SR04 sensor, 4 or more
+•	HC-SR04 sensor, 3 or more
 
 •	Portable power source, 1
 
 •	Belt
 
-•	Sensor container
-
-•	Passive buzzer, 4
+•	Passive buzzer, 1
 
 
 # Software components:
@@ -67,7 +65,7 @@ https://drive.google.com/file/d/1E1_nKRRXoEJW6rlucN_z-orAYR1b-wM6/view?usp=shari
 # Final prototype:
 
 Progress Update:
-We added an extra buzzer so that the sound was more clear. We also tested the belt in a more real world setting, group member Ali El Sayed walked down the department corridor with his eyes closed, relying on the belt for naviation.
+We added an extra buzzer so that the sound was more clear. We also tested the belt in a more real world setting, group member Ali El Sayed walked down the department corridor with his eyes closed, relying on the belt for navigation.
 
 Demo Video Link:
 https://drive.google.com/file/d/1FaJuXAE8ZRgQ93hcsdgnMr28tbjL-AHt/view?usp=sharing
