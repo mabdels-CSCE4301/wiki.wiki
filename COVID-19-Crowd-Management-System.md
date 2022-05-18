@@ -1,6 +1,6 @@
 # Overview: COVID-19 Crowd Management System
 
-The idea of this project is to build and implement a crowd management system in large public/private premises to control and monitor the number of people entering and exiting the premises to ensure the public safety of people, especially in global health crises such as COVID-19, in addition to measuring the body temperature. Users can request real-time information and statistics on the number of people and the average body temperature using a social networking application (WhatsApp).
+The idea of this project is to build and implement a crowd management system in large public/private premises to control and monitor the number of people entering and exiting the premises to ensure the public safety of people, especially in global health crises such as COVID-19, in addition to measuring the body temperature. Users can request real-time information and statistics on the number of people using a social networking application (WhatsApp).
 
 ![image](https://user-images.githubusercontent.com/49607596/168570096-cb128ad7-98bb-4842-b333-cdf12cf4cad4.png)
 
@@ -28,6 +28,7 @@ The idea of this project is to build and implement a crowd management system in 
 * ThingESP
 * Twilio
 * TeraTerm/Serial/PuTTY
+* Arduino IDE
 
 
 
@@ -74,6 +75,8 @@ The final prototype consists of two parts:
 
 The PIR motion sensors (incrementing and decrementing sensors) communicate with the STM32L432KC Nucleo board through GPIO Pins which get triggered when someone passes by the sensors. A counter gets incremented or decremented according to the motion sensor it passes by. The counter value is passed to the ESP32 board through UART2. 
 
+The second part of the project is using the Contactless Infrared Thermometer Module - MLX90614 to measure the body temperature. The user will be asked to place his finger close to the sensor to measure his/her body temperature before entering the desired premise. Two LEDs will be used to indicate the user's body temperature. A red LED will turn on when the user's body temperature exceeds 37.9 degrees celsius, otherwise, a green LED will be turned on indicating a safe body temperature reading.
+
 ## Circuitry:
 
 ![image](https://user-images.githubusercontent.com/49607596/168880170-e225fb9c-04ad-4c02-a38d-0f71e47c1e28.png)
@@ -81,6 +84,13 @@ The PIR motion sensors (incrementing and decrementing sensors) communicate with 
 ## STM32CubeIDE Configurations & Code:
 
 ## Arduino IDE Configurations & Code:
+Arduino has been used in the project in configuring and running the ESP32 Wifi Module and configuring and running the Contactless Infrared Thermometer Module - MLX90614. 
+
+The following libraries were installed in Arduino IDE to configure the ESP32 Module and the Contactless Infrared Thermometer Module - MLX90614:
+
+* Adafruit MLX
+* ESP32
+* ThingESP
 
 ## Video Demo:
 
