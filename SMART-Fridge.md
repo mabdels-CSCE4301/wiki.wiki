@@ -69,7 +69,7 @@ Next Steps:
 [Prototype2 Demo](https://drive.google.com/file/d/1jwTtuIyOp-E0GkUlaRnirRBDJSuKwNcy/view?usp=sharing)
 
 # Final Prototype
- **In Progress**
+
 ## STM32CubeMx Pin Configurations
 ![image](https://user-images.githubusercontent.com/75078872/169050970-e8ecce5b-96a2-4ccf-823d-f7633cbab042.png)
 ![image](https://user-images.githubusercontent.com/75078872/169051106-6afce586-c03b-408e-9f66-605039878ae8.png)
