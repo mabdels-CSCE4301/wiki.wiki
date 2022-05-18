@@ -84,15 +84,18 @@ Next Steps:
 # Challenges
 1. We first started by using the pressure sensor MS5540C, but unfortunately this sensor wasn't fit for our project purposes. So we decided to use an FSR (force-sensitive resistor) and we were able to successfully interface with this sensor.
 2. Having to use ESP32 and configuring it as a WiFi module, and connecting to WhatsApp Bot using Twilio API, since we had to learn how to deal with Twilio and the WhatsApp bot as well as ESPThing, which is a library that utilizes the use of the WhatsApp bot.
+3.  Configuring the FSR on Arduino since we had trouble configuring multiple ADC channels to get values from Temperature and FSR sensors
 
 # Limitations
 1. Having to use ESP32 as a WiFi module, thus increasing the size and complexity of our circuitry.
 2. Using a LED to mimic the AC.
 3. Having to add extra layers beneath the fridge so that we can concentrate the force applied by the fridge on the FSR, since the FSR area is small.
+4. Configuring the FSR on Arduino since we had trouble configuring multiple ADC channels to get values from Temperature and FSR sensors
 
 # Future Work
 1. Using a GPS module to track the location of the Fridge to make it easier for our vendors to know which fridge is out of stock.
 2. Configuring WhatsApp to automatically call the vendors instead of just sending reminders to the fridge owner.
+3. Using a board with more than one ADC or using an external ADC.
 
 # References
 1. [ESP32 Telegram](https://randomnerdtutorials.com/telegram-control-esp32-esp8266-nodemcu-outputs/)
