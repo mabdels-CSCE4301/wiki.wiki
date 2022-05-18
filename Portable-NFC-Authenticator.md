@@ -92,7 +92,7 @@ In short, our system works as follows:
 <img src="https://i.ibb.co/6NKNRpW/Whats-App-Image-2022-05-18-at-1-44-59-PM.jpg" width="1000">
 
 ## User Found
-<img src="https://user-images.githubusercontent.com/63199469/169032094-b6b7bc5a-7101-41d4-9ce9-30beef38b7c7.png" width="1000">
+<img src="https://i.ibb.co/hWBCD7s/Whats-App-Image-2022-05-18-at-1-44-59-PM-1.jpg" width="1000">
 
 ## User Not Found
 <img src="https://i.ibb.co/5B6MdqV/Whats-App-Image-2022-05-18-at-1-45-00-PM.jpg" width="1000">
