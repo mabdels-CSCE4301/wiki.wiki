@@ -21,6 +21,7 @@ only if there is an available slot.
 * STM32 nucleoboard
 * Breadboard
 * Jumper wires
+* Esp board
 
 
 
