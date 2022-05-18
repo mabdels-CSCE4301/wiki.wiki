@@ -107,6 +107,9 @@ For setting the alarm we used Timer 1, with a source clock of 4 MHz. We used cha
 
 ## New configurations
 
+## New connections
+<img width="561" alt="Screen Shot 2022-05-18 at 3 22 54 PM" src="https://user-images.githubusercontent.com/78804380/169048917-1e7abd46-460f-4ece-9f81-771e292e35d2.png">
+
 
 
 ## Technical Challenges
