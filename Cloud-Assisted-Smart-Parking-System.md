@@ -72,7 +72,20 @@ What the firestore cloud database looks like:
 
 <img width="944" alt="image" src="https://user-images.githubusercontent.com/73145648/169067611-a66262e1-d434-4855-a270-cc527c0f6ba9.png">
 
+We then use an ESP32 that comes with a built in wifi module and a library to support it that allows us to send, receive and patch data from firebase firestore. We only need to specify which field is getting patched (which for our case is the Available field). Since the IR sensors are active low, when an obstacle is detected the input coming to the esp32 pin is set to low but when there is no collision with the IR sensor then the input is set to high. After we get the data from the IR sensor, we send it to firestore and only have to scroll down to refresh the application so that the positions would update.
 
 # Challenges
+The contrast of the LCD display module was too high so we used a potentiometer to solve this.
 
 # Results
+The set-up:
+![image](https://user-images.githubusercontent.com/73145648/169069419-7fa703d3-94a2-40b8-8699-64c8bfd65197.png)
+![image](https://user-images.githubusercontent.com/73145648/169069705-63b8ba84-709e-4d17-9488-f2b6231eed99.png)
+
+----- Upload Video of test Here -----
+
+# Future Work
+
+* Add more parking spaces
+* The app should be more dynamic and show number of free spaces as well as more than 3 spaces depending on parking slot
+* Add a servo motor for gate (similar to gates at AUC that go up when someone enters)
