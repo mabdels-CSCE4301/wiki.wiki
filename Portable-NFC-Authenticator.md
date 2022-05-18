@@ -97,4 +97,5 @@ In short, our system works as follows:
 ## User Not Found
 <img src="https://i.ibb.co/5B6MdqV/Whats-App-Image-2022-05-18-at-1-45-00-PM.jpg" width="1000">
 
-
+## TeraTerm Output
+<img src="https://i.ibb.co/4248f8z/TeraTerm.jpg" width="1000">
