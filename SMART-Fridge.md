@@ -88,6 +88,7 @@ Next Steps:
 # Limitations
 1. Having to use ESP32 as a WiFi module, thus increasing the size and complexity of our circuitry.
 2. Using a LED to mimic the AC.
+3. Having to add extra layers beneath the fridge so that we can concentrate the force applied by the fridge on the FSR, since the FSR area is small.
 
 # Future Work
 1. Using a GPS module to track the location of the Fridge to make it easier for our vendors to know which fridge is out of stock.
@@ -99,3 +100,4 @@ Next Steps:
 3. [ThingESP Platform](https://github.com/SiddheshNan/ThingESP-Arduino-Library)
 4. [LM35DZ Datasheet](https://www.ti.com/lit/ds/symlink/lm35.pdf)
 5. [Twilio Sandbox for whatsapp](https://www.twilio.com/docs/whatsapp/sandbox)
+6. [FSR](https://learn.adafruit.com/force-sensitive-resistor-fsr)
