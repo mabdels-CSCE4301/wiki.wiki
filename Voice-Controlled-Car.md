@@ -172,6 +172,10 @@ All the goals of this phase were validated, verified, documented, and shown in t
 
 [Youtube demo -- Voice Controlled Car](https://youtu.be/EeMR3zLN9o8)
 
+# Project Code:
+
+[embedded code](https://github.com/alighazal/Voice-Controlled-Car)
+
 
 
 
